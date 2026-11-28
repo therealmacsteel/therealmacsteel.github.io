@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T20:17:23Z",
- "total_verified": 635,
+ "generated_at": "2026-11-28T21:17:24Z",
+ "total_verified": 636,
  "by_platform": {
+  "instagram": 166,
   "tiktok": 213,
-  "instagram": 165,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgS9mRqJbck/",
+   "ts": "2026-11-28T20:38:25.324881+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713278546721918222",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7710758256532016414",
    "ts": "2026-11-21T22:41:37.577958+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video"
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/8CI8DkN9qUs",
-   "ts": "2026-11-21T22:17:34.326855+00:00",
-   "caption": "Are your prompts missing when to use them, expected output, failure mode, and fix? Most AI prompt packs hand over text and leave you to debug the gaps. Mac Steel\u2019s Agent Prompt Pac"
   }
  ]
 }
