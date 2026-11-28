@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T22:17:25Z",
- "total_verified": 636,
+ "generated_at": "2026-11-28T23:17:24Z",
+ "total_verified": 637,
  "by_platform": {
+  "tiktok": 214,
   "instagram": 166,
-  "tiktok": 213,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7713355863540370718",
+   "ts": "2026-11-28T22:41:39.727958+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Designing a Distributed Ledger for Secure Data Sharing \u2192 Autonomous Agent Training Data Generation \u2192 Autonomous Agent Evaluat"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgS9mRqJbck/",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7710779446604647710",
    "ts": "2026-11-22T00:03:24.646342+00:00",
    "caption": "Want your routine work to run without you? Get 7 prompts for your AI stack from Mac Steel. Job 400 runs exactly like job 1. Scheduled jobs run unattended. Failures return causes, n"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7710758256532016414",
-   "ts": "2026-11-21T22:41:37.577958+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video"
   }
  ]
 }
