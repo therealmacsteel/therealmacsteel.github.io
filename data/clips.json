@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T23:17:24Z",
- "total_verified": 637,
+ "generated_at": "2026-11-29T00:17:27Z",
+ "total_verified": 638,
  "by_platform": {
-  "tiktok": 214,
+  "tiktok": 215,
   "instagram": 166,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7713377008209661214",
+   "ts": "2026-11-29T00:03:07.005095+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713355863540370718",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/p/DgDL8IJjTHM/",
    "ts": "2026-11-22T16:01:45.233173+00:00",
    "caption": "Your next five posts in three to eight minutes? A working schedule with failure alerts to your phone is waiting at Mac Steel Blueprints Copy-paste commands, setup steps, and troubl"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7710779446604647710",
-   "ts": "2026-11-22T00:03:24.646342+00:00",
-   "caption": "Want your routine work to run without you? Get 7 prompts for your AI stack from Mac Steel. Job 400 runs exactly like job 1. Scheduled jobs run unattended. Failures return causes, n"
   }
  ]
 }
