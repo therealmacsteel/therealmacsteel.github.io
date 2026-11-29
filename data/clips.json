@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T02:17:26Z",
- "total_verified": 638,
+ "generated_at": "2026-11-29T03:17:34Z",
+ "total_verified": 639,
  "by_platform": {
-  "tiktok": 215,
+  "tiktok": 216,
   "instagram": 166,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7713423561922186527",
+   "ts": "2026-11-29T03:03:42.376353+00:00",
+   "caption": "Why do most prompt packs leave you guessing? 25 prompts, each with when to use it, expected output, failure mode, and fix. No hollow templates. Real failure cases, like a health ch"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713377008209661214",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7711052031863164190",
    "ts": "2026-11-22T17:41:42.835443+00:00",
    "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/p/DgDL8IJjTHM/",
-   "ts": "2026-11-22T16:01:45.233173+00:00",
-   "caption": "Your next five posts in three to eight minutes? A working schedule with failure alerts to your phone is waiting at Mac Steel Blueprints Copy-paste commands, setup steps, and troubl"
   }
  ]
 }
