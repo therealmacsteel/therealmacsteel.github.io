@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T16:17:32Z",
- "total_verified": 643,
+ "generated_at": "2026-11-30T17:17:28Z",
+ "total_verified": 644,
  "by_platform": {
+  "instagram": 167,
   "tiktok": 220,
-  "instagram": 166,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgXyZ2NTC-u/",
+   "ts": "2026-11-30T17:08:15.712870+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713795023598390541",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7711196979770035486",
    "ts": "2026-11-23T03:04:02.502147+00:00",
    "caption": "Want seven prompts that keep your system consistent, unattended and honest? Mac Steel\u2019s 7 Prompts from a Live Agent Stack helps your business run routine work the same way every ti"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7711150722846379295",
-   "ts": "2026-11-23T00:37:08.232087+00:00",
-   "caption": "Stop paying for content automation software. What part of your weekly posting takes longest? Five blueprints from Mac Steel show how one Python script turns a topic into posts for "
   }
  ]
 }
