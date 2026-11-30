@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T18:17:29Z",
- "total_verified": 645,
+ "generated_at": "2026-11-30T19:17:32Z",
+ "total_verified": 646,
  "by_platform": {
+  "instagram": 168,
   "tiktok": 221,
-  "instagram": 167,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgYHFb6oai1/",
+   "ts": "2026-11-30T19:08:46.810058+00:00",
+   "caption": "One long video, 25 prompts \u2014 how many posts can you squeeze from your next upload? Mac Steel gives you 25 repurposing prompts that turn one long video into short clips, blog posts,"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714020717146262814",
@@ -220,12 +226,6 @@
    "url": "https://www.facebook.com/reel/907370722206864",
    "ts": "2026-11-23T18:02:01.671763+00:00",
    "caption": "7 prompts keep your routine work consistent unattended and honest You want AI handling the repeat jobs while you run your business. Mac Steel's 7 Prompts give you the exact brief f"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7711423192220323102",
-   "ts": "2026-11-23T17:41:59.548346+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOU"
   }
  ]
 }
