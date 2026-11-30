@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T23:20:38Z",
- "total_verified": 639,
+ "generated_at": "2026-11-30T00:17:24Z",
+ "total_verified": 642,
  "by_platform": {
-  "tiktok": 216,
+  "tiktok": 219,
   "instagram": 166,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,24 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7713750464872926495",
+   "ts": "2026-11-30T00:12:16.860009+00:00",
+   "caption": "Does your self-hosted AI run 24/7 on hardware you already own? It is a 14 page guide in six sections. Section 4 shows the scheduling commands you actually use and how jobs group so"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7713747874948893983",
+   "ts": "2026-11-30T00:02:51.745004+00:00",
+   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7713744160309693727",
+   "ts": "2026-11-29T23:48:26.677959+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713423561922186527",
@@ -208,24 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7711129332957187358",
    "ts": "2026-11-22T22:41:34.251106+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Security Measures for Data Protection \u2192 Autonomous Agent Transparency and Explainability for Improved Trust "
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/jU_HKbAGsv4",
-   "ts": "2026-11-22T22:17:50.775664+00:00",
-   "caption": "Can your business run five AI workflows without a monthly SaaS bill? You get five blueprints from the Mac Steel system. One Python script turns a topic into posts for five social p"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/p/DgDghSIgl9z/",
-   "ts": "2026-11-22T19:02:32.056722+00:00",
-   "caption": "7 prompts keep your system consistent, unattended and honest Stop rewriting instructions for every routine task. Mac Steel\u2019s 7 Prompts give you a reusable stack for identity, sched"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7711052031863164190",
-   "ts": "2026-11-22T17:41:42.835443+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
   }
  ]
 }
