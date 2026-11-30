@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T14:17:35Z",
+ "generated_at": "2026-11-30T15:17:34Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
- "closed_total": 493,
- "excluded_unmarkable": 114,
- "win_rate": 0.288,
- "avg_trade_pct": -2.77,
- "open_total": 153,
- "open_avg_pct": 1.08,
+ "closed_total": 498,
+ "excluded_unmarkable": 117,
+ "win_rate": 0.287,
+ "avg_trade_pct": -2.76,
+ "open_total": 170,
+ "open_avg_pct": 0.78,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -20,19 +20,19 @@
   },
   {
    "lane": "Macro ETFs",
-   "closed": 139,
-   "win_rate": 0.137,
-   "avg_win_pct": 11.25,
+   "closed": 140,
+   "win_rate": 0.143,
+   "avg_win_pct": 11.19,
    "avg_loss_pct": -7.1,
-   "avg_trade_pct": -4.59
+   "avg_trade_pct": -4.48
   },
   {
    "lane": "Shorts (simulated)",
-   "closed": 132,
-   "win_rate": 0.53,
+   "closed": 136,
+   "win_rate": 0.515,
    "avg_win_pct": 12.25,
-   "avg_loss_pct": -6.6,
-   "avg_trade_pct": 3.4
+   "avg_loss_pct": -6.54,
+   "avg_trade_pct": 3.13
   },
   {
    "lane": "Congress disclosures",
@@ -52,6 +52,61 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "META",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 607.1,
+   "exit": 638.54,
+   "pnl_pct": -5.18,
+   "opened": "2026-11-25",
+   "closed": "2026-11-30",
+   "exit_reason": "stop"
+  },
+  {
+   "asset": "EWY",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 136.1,
+   "exit": 143.66,
+   "pnl_pct": -5.55,
+   "opened": "2026-11-23",
+   "closed": "2026-11-30",
+   "exit_reason": "stop"
+  },
+  {
+   "asset": "XME",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 80.71,
+   "exit": 88.88,
+   "pnl_pct": 10.12,
+   "opened": "2026-11-20",
+   "closed": "2026-11-30",
+   "exit_reason": "target"
+  },
+  {
+   "asset": "AVGO",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 306.84,
+   "exit": 326.0,
+   "pnl_pct": -6.24,
+   "opened": "2026-11-20",
+   "closed": "2026-11-30",
+   "exit_reason": "stop"
+  },
+  {
+   "asset": "EWJ",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 85.59,
+   "exit": 89.98,
+   "pnl_pct": -5.13,
+   "opened": "2026-11-20",
+   "closed": "2026-11-30",
+   "exit_reason": "stop"
+  },
   {
    "asset": "SMH",
    "lane": "Shorts (simulated)",
@@ -271,64 +326,29 @@
    "opened": "2026-11-19",
    "closed": "2026-11-27",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "META",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 577.96,
-   "exit": 607.1,
-   "pnl_pct": -5.04,
-   "opened": "2026-11-25",
-   "closed": "2026-11-25",
-   "exit_reason": "stop"
-  },
-  {
-   "asset": "SMH",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 396.63,
-   "exit": 419.14,
-   "pnl_pct": -5.68,
-   "opened": "2026-11-25",
-   "closed": "2026-11-25",
-   "exit_reason": "stop"
-  },
-  {
-   "asset": "SPCX",
-   "lane": "Congress disclosures",
-   "side": "long",
-   "entry": 114.39,
-   "exit": 126.53,
-   "pnl_pct": 10.61,
-   "opened": "2026-11-25",
-   "closed": "2026-11-25",
-   "exit_reason": "target"
-  },
-  {
-   "asset": "NWL",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 5.36,
-   "exit": 5.93,
-   "pnl_pct": 10.73,
-   "opened": "2026-11-23",
-   "closed": "2026-11-25",
-   "exit_reason": "target"
-  },
-  {
-   "asset": "CHRW",
-   "lane": "Congress disclosures",
-   "side": "long",
-   "entry": 129.39,
-   "exit": 142.79,
-   "pnl_pct": 10.36,
-   "opened": "2026-11-09",
-   "closed": "2026-11-25",
-   "exit_reason": "target"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "META",
+   "pnl_pct": -5.18
+  },
+  {
+   "asset": "EWY",
+   "pnl_pct": -5.55
+  },
+  {
+   "asset": "XME",
+   "pnl_pct": 10.12
+  },
+  {
+   "asset": "AVGO",
+   "pnl_pct": -6.24
+  },
+  {
+   "asset": "EWJ",
+   "pnl_pct": -5.13
+  },
   {
    "asset": "SMH",
    "pnl_pct": -6.23
@@ -548,72 +568,52 @@
   {
    "asset": "SLV",
    "pnl_pct": 67.59
-  },
-  {
-   "asset": "SLV",
-   "pnl_pct": 63.17
-  },
-  {
-   "asset": "XLK",
-   "pnl_pct": -6.39
-  },
-  {
-   "asset": "URA",
-   "pnl_pct": -5.52
-  },
-  {
-   "asset": "ASML",
-   "pnl_pct": -9.32
-  },
-  {
-   "asset": "VIXY",
-   "pnl_pct": -9.41
   }
  ],
  "best_open": [
-  {
-   "asset": "XME",
-   "lane": "Macro ETFs",
-   "side": "long",
-   "entry": 80.71,
-   "mark": 88.41,
-   "pnl_pct": 9.54,
-   "opened": "2026-11-20"
-  },
   {
    "asset": "EEM",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 54.38,
-   "mark": 59.52,
-   "pnl_pct": 9.45,
+   "mark": 59.62,
+   "pnl_pct": 9.64,
    "opened": "2026-11-20"
+  },
+  {
+   "asset": "COPX",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 57.19,
+   "mark": 61.87,
+   "pnl_pct": 8.17,
+   "opened": "2026-11-20"
+  },
+  {
+   "asset": "SPCX",
+   "lane": "Congress disclosures",
+   "side": "long",
+   "entry": 126.53,
+   "mark": 136.71,
+   "pnl_pct": 8.05,
+   "opened": "2026-11-25"
   },
   {
    "asset": "MLM",
    "lane": "Congress disclosures",
    "side": "long",
    "entry": 502.43,
-   "mark": 541.38,
-   "pnl_pct": 7.75,
+   "mark": 541.42,
+   "pnl_pct": 7.76,
    "opened": "2026-09-10"
   },
   {
-   "asset": "UNG",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 10.27,
-   "mark": 9.48,
-   "pnl_pct": 7.69,
-   "opened": "2026-09-09"
-  },
-  {
-   "asset": "XLC",
-   "lane": "Macro ETFs",
+   "asset": "EBS",
+   "lane": "Equity factor model",
    "side": "long",
-   "entry": 100.03,
-   "mark": 107.5,
-   "pnl_pct": 7.47,
+   "entry": 5.19,
+   "mark": 5.58,
+   "pnl_pct": 7.51,
    "opened": "2026-11-23"
   }
  ],
@@ -623,7 +623,7 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1646.4,
+   "mark": 1646.5,
    "pnl_pct": -31.23,
    "opened": "2026-09-02"
   },
@@ -632,46 +632,46 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 59224.2,
-   "pnl_pct": -23.0,
+   "mark": 59234.63,
+   "pnl_pct": -22.98,
    "opened": "2026-09-02"
+  },
+  {
+   "asset": "SLV",
+   "lane": "Options (simulated)",
+   "side": "long",
+   "entry": 3.42,
+   "mark": 3.0,
+   "pnl_pct": -12.3,
+   "opened": "2026-11-30"
   },
   {
    "asset": "GLD",
    "lane": "Options (simulated)",
    "side": "long",
    "entry": 4.69,
-   "mark": 4.3,
-   "pnl_pct": -8.21,
+   "mark": 4.16,
+   "pnl_pct": -11.41,
    "opened": "2026-11-30"
   },
   {
-   "asset": "META",
+   "asset": "XME",
    "lane": "Shorts (simulated)",
    "side": "short",
-   "entry": 607.1,
-   "mark": 633.0,
-   "pnl_pct": -4.27,
-   "opened": "2026-11-25"
-  },
-  {
-   "asset": "EWJ",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 85.59,
-   "mark": 89.04,
-   "pnl_pct": -4.03,
-   "opened": "2026-11-20"
+   "entry": 85.4,
+   "mark": 88.89,
+   "pnl_pct": -4.09,
+   "opened": "2026-11-19"
   }
  ],
  "book": {
   "mode": "PAPER",
   "inception": "2026-09-25",
   "capital": 69769.61,
-  "nav": 61555.0,
-  "book_pct": -11.77,
-  "spy_pct": -6.21,
-  "days": 46,
+  "nav": 61860.47,
+  "book_pct": -11.34,
+  "spy_pct": -4.96,
+  "days": 47,
   "positions": [
    {
     "symbol": "BIL",
@@ -683,7 +683,7 @@
    },
    {
     "symbol": "EEM",
-    "qty": 38.0
+    "qty": 36.0
    },
    {
     "symbol": "EFA",
@@ -695,7 +695,7 @@
    },
    {
     "symbol": "QQQ",
-    "qty": 4.0
+    "qty": 3.0
    },
    {
     "symbol": "SPY",
@@ -724,7 +724,7 @@
    "spy_at_start": 715.78
   },
   "risk": "daily loss -4%: no increases; drawdown -15%: halve; -25%: flat + halt",
-  "shadow_costs": 271.15,
+  "shadow_costs": 271.92,
   "curve": [
    {
     "date": "2026-09-25",
@@ -1001,9 +1001,29 @@
     "nav": 61555.0,
     "book_pct": -11.77,
     "spy_pct": -6.21
+   },
+   {
+    "date": "2026-11-30",
+    "nav": 61860.47,
+    "book_pct": -11.34,
+    "spy_pct": -4.96
    }
   ],
   "fills": [
+   {
+    "date": "2026-11-30",
+    "symbol": "QQQ",
+    "side": "sell",
+    "qty": 1.0,
+    "price": 656.29
+   },
+   {
+    "date": "2026-11-30",
+    "symbol": "EEM",
+    "side": "sell",
+    "qty": 2.0,
+    "price": 59.56
+   },
    {
     "date": "2026-11-27",
     "symbol": "UUP",
@@ -1164,20 +1184,6 @@
     "side": "sell",
     "qty": 503.0,
     "price": 59.69
-   },
-   {
-    "date": "2026-11-20",
-    "symbol": "SPY",
-    "side": "sell",
-    "qty": 1.0,
-    "price": 712.55
-   },
-   {
-    "date": "2026-11-20",
-    "symbol": "EFA",
-    "side": "sell",
-    "qty": 2.0,
-    "price": 97.95
    }
   ],
   "backtest": "Both pre-registered backtests FAILED the bar vs SPY (CAGR 9.32% / 14.08% vs 11.20%; Sharpe 0.58 / 0.61). The book runs to measure, not to claim."
