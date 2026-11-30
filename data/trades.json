@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-30T20:17:38Z",
+ "generated_at": "2026-11-30T21:17:35Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
- "closed_total": 500,
+ "closed_total": 501,
  "excluded_unmarkable": 117,
- "win_rate": 0.286,
- "avg_trade_pct": -2.78,
- "open_total": 168,
- "open_avg_pct": 0.84,
+ "win_rate": 0.287,
+ "avg_trade_pct": -2.75,
+ "open_total": 167,
+ "open_avg_pct": 0.73,
  "lanes": [
   {
    "lane": "Equity factor model",
-   "closed": 145,
-   "win_rate": 0.214,
-   "avg_win_pct": 13.97,
+   "closed": 146,
+   "win_rate": 0.219,
+   "avg_win_pct": 13.85,
    "avg_loss_pct": -7.86,
-   "avg_trade_pct": -3.2
+   "avg_trade_pct": -3.1
   },
   {
    "lane": "Macro ETFs",
@@ -52,6 +52,17 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "ZETA",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 31.2,
+   "exit": 34.38,
+   "pnl_pct": 10.19,
+   "opened": "2026-11-23",
+   "closed": "2026-11-30",
+   "exit_reason": "target"
+  },
   {
    "asset": "CRMD",
    "lane": "Equity factor model",
@@ -315,20 +326,13 @@
    "opened": "2026-11-20",
    "closed": "2026-11-27",
    "exit_reason": "target"
-  },
-  {
-   "asset": "EWZ",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 29.22,
-   "exit": 34.48,
-   "pnl_pct": -18.0,
-   "opened": "2026-11-20",
-   "closed": "2026-11-27",
-   "exit_reason": "stop"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "ZETA",
+   "pnl_pct": 10.19
+  },
   {
    "asset": "CRMD",
    "pnl_pct": -5.66
@@ -564,10 +568,6 @@
   {
    "asset": "USO",
    "pnl_pct": -5.69
-  },
-  {
-   "asset": "INTC",
-   "pnl_pct": 10.5
   }
  ],
  "best_open": [
@@ -576,26 +576,8 @@
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 54.38,
-   "mark": 59.73,
-   "pnl_pct": 9.83,
-   "opened": "2026-11-20"
-  },
-  {
-   "asset": "ZETA",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 31.2,
-   "mark": 34.19,
-   "pnl_pct": 9.58,
-   "opened": "2026-11-23"
-  },
-  {
-   "asset": "COPX",
-   "lane": "Macro ETFs",
-   "side": "long",
-   "entry": 57.19,
-   "mark": 62.38,
-   "pnl_pct": 9.08,
+   "mark": 59.75,
+   "pnl_pct": 9.87,
    "opened": "2026-11-20"
   },
   {
@@ -603,17 +585,35 @@
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 100.03,
-   "mark": 108.91,
-   "pnl_pct": 8.88,
+   "mark": 109.26,
+   "pnl_pct": 9.23,
    "opened": "2026-11-23"
+  },
+  {
+   "asset": "COPX",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 57.19,
+   "mark": 62.37,
+   "pnl_pct": 9.06,
+   "opened": "2026-11-20"
+  },
+  {
+   "asset": "SPCX",
+   "lane": "Congress disclosures",
+   "side": "long",
+   "entry": 126.53,
+   "mark": 137.31,
+   "pnl_pct": 8.52,
+   "opened": "2026-11-25"
   },
   {
    "asset": "MLM",
    "lane": "Congress disclosures",
    "side": "long",
    "entry": 502.43,
-   "mark": 543.03,
-   "pnl_pct": 8.08,
+   "mark": 543.83,
+   "pnl_pct": 8.24,
    "opened": "2026-09-10"
   }
  ],
@@ -659,8 +659,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 59.66,
-   "mark": 62.38,
-   "pnl_pct": -4.57,
+   "mark": 62.37,
+   "pnl_pct": -4.55,
    "opened": "2026-11-19"
   }
  ],
