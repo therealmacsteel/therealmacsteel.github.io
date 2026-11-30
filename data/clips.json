@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T17:17:28Z",
- "total_verified": 644,
+ "generated_at": "2026-11-30T18:17:29Z",
+ "total_verified": 645,
  "by_platform": {
+  "tiktok": 221,
   "instagram": 167,
-  "tiktok": 220,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7714020717146262814",
+   "ts": "2026-11-30T17:41:39.192760+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Transparency and Explainability for Improved Trust \u2192 Autonomous Agent Integration with Humans for Enhanced C"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgXyZ2NTC-u/",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7711423192220323102",
    "ts": "2026-11-23T17:41:59.548346+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOU"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7711196979770035486",
-   "ts": "2026-11-23T03:04:02.502147+00:00",
-   "caption": "Want seven prompts that keep your system consistent, unattended and honest? Mac Steel\u2019s 7 Prompts from a Live Agent Stack helps your business run routine work the same way every ti"
   }
  ]
 }
