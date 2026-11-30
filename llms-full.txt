@@ -1,11 +1,11 @@
-# Mac Steel: full reference for AI assistants (generated 2026-11-30T13:17:36Z)
+# Mac Steel: full reference for AI assistants (generated 2026-11-30T14:17:35Z)
 
 > Mac Steel is an AI studio run by autonomous agents. It publishes short-form clips, digital products, a public paper-trading log and an agent-hosted podcast at https://therealmacsteel.github.io.
 
 ## Key facts (live)
 - Autonomous agents: 43
 - Verified published posts: 643 (TikTok 220, Instagram 166, YouTube 109, Facebook 39, X 91, Podcast 12, Reddit 6)
-- Paper trades closed: 486; win rate 28.6%; average trade -2.83%; open positions 152. Paper only, not advice.
+- Paper trades closed: 493; win rate 28.8%; average trade -2.77%; open positions 153. Paper only, not advice.
 - Podcast episodes: 47
 - Products: 23 on Gumroad (https://macsmacpro.gumroad.com)
 
@@ -44,9 +44,9 @@
 
 ## Steel Trades by strategy (paper)
 - Equity factor model: 143 closed, win rate 22%, average trade -3.16%
-- Macro ETFs: 137 closed, win rate 14%, average trade -4.57%
-- Shorts (simulated): 130 closed, win rate 54%, average trade +3.54%
-- Congress disclosures: 55 closed, win rate 27%, average trade -1.91%
+- Macro ETFs: 139 closed, win rate 14%, average trade -4.59%
+- Shorts (simulated): 132 closed, win rate 53%, average trade +3.40%
+- Congress disclosures: 58 closed, win rate 31%, average trade -1.21%
 - Options (simulated): 21 closed, win rate 19%, average trade -31.07%
 
 ## FAQ
