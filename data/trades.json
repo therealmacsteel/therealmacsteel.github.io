@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T09:17:30Z",
+ "generated_at": "2026-11-30T10:17:30Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
  "closed_total": 486,
- "excluded_unmarkable": 111,
+ "excluded_unmarkable": 114,
  "win_rate": 0.286,
  "avg_trade_pct": -2.83,
  "open_total": 152,
- "open_avg_pct": 1.12,
+ "open_avg_pct": 1.16,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1631.35,
-   "pnl_pct": -31.86,
+   "mark": 1654.44,
+   "pnl_pct": -30.9,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 59123.65,
-   "pnl_pct": -23.13,
+   "mark": 59466.32,
+   "pnl_pct": -22.68,
    "opened": "2026-09-02"
   },
   {
@@ -646,15 +646,6 @@
    "opened": "2026-11-25"
   },
   {
-   "asset": "AAPL",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 3.08,
-   "mark": 2.94,
-   "pnl_pct": -4.23,
-   "opened": "2026-11-27"
-  },
-  {
    "asset": "EWJ",
    "lane": "Shorts (simulated)",
    "side": "short",
@@ -662,6 +653,15 @@
    "mark": 89.04,
    "pnl_pct": -4.03,
    "opened": "2026-11-20"
+  },
+  {
+   "asset": "VGK",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 82.64,
+   "mark": 85.92,
+   "pnl_pct": -3.97,
+   "opened": "2026-11-23"
   }
  ],
  "book": {
