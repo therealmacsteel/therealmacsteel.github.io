@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T18:17:27Z",
- "total_verified": 651,
+ "generated_at": "2026-12-01T19:17:31Z",
+ "total_verified": 652,
  "by_platform": {
+  "instagram": 170,
   "tiktok": 225,
-  "instagram": 169,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgars6fhTeK/",
+   "ts": "2026-12-01T19:02:28.078402+00:00",
+   "caption": "Track your 100% completion for Basketball Hoops. Use these interactive checklists to sync your progress with the game."
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714391821048204575",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7711871496053919006",
    "ts": "2026-11-24T22:41:35.419562+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Summarize Video Quotes for Audio Ads \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7711794231454502175",
-   "ts": "2026-11-24T17:41:42.887582+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Conflict Resolution for Resolving Human-Human Disagreements \u2192 Autonomous Agent Predictive Maintenance for Eq"
   }
  ]
 }
