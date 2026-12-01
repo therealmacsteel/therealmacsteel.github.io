@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T23:17:27Z",
- "total_verified": 646,
+ "generated_at": "2026-12-01T00:17:29Z",
+ "total_verified": 647,
  "by_platform": {
+  "tiktok": 222,
   "instagram": 168,
-  "tiktok": 221,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7714119329490521375",
+   "ts": "2026-12-01T00:04:25.547090+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYHFb6oai1/",
@@ -220,12 +226,6 @@
    "url": "https://www.youtube.com/shorts/aKglZYGPo9M",
    "ts": "2026-11-23T19:18:32.993041+00:00",
    "caption": "What does your business look like with seven reliable prompts? Mac Steel\u2019s 7 Prompts from a Live Agent Stack helps your system stay consistent and honest while running unattended. "
-  },
-  {
-   "platform": "facebook",
-   "url": "https://www.facebook.com/reel/907370722206864",
-   "ts": "2026-11-23T18:02:01.671763+00:00",
-   "caption": "7 prompts keep your routine work consistent unattended and honest You want AI handling the repeat jobs while you run your business. Mac Steel's 7 Prompts give you the exact brief f"
   }
  ]
 }
