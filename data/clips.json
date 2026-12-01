@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T02:17:28Z",
- "total_verified": 647,
+ "generated_at": "2026-12-01T03:17:27Z",
+ "total_verified": 648,
  "by_platform": {
-  "tiktok": 222,
+  "tiktok": 223,
   "instagram": 168,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7714165814215101710",
+   "ts": "2026-12-01T03:03:56.646452+00:00",
+   "caption": "Want your content pipeline scheduled without a SaaS subscription? Three to eight minutes turns one topic into posts for five social platforms using Mac Steel blueprints. Step-by-st"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714119329490521375",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7711500424045530398",
    "ts": "2026-11-23T22:41:37.989711+00:00",
    "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/aKglZYGPo9M",
-   "ts": "2026-11-23T19:18:32.993041+00:00",
-   "caption": "What does your business look like with seven reliable prompts? Mac Steel\u2019s 7 Prompts from a Live Agent Stack helps your system stay consistent and honest while running unattended. "
   }
  ]
 }
