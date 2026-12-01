@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:17:27Z",
+ "generated_at": "2026-12-01T10:17:32Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
@@ -8,7 +8,7 @@
  "win_rate": 0.287,
  "avg_trade_pct": -2.75,
  "open_total": 168,
- "open_avg_pct": 0.66,
+ "open_avg_pct": 0.7,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -599,15 +599,6 @@
    "opened": "2026-11-20"
   },
   {
-   "asset": "SPCX",
-   "lane": "Congress disclosures",
-   "side": "long",
-   "entry": 126.53,
-   "mark": 137.31,
-   "pnl_pct": 8.52,
-   "opened": "2026-11-25"
-  },
-  {
    "asset": "MLM",
    "lane": "Congress disclosures",
    "side": "long",
@@ -615,6 +606,15 @@
    "mark": 543.83,
    "pnl_pct": 8.24,
    "opened": "2026-09-10"
+  },
+  {
+   "asset": "SPCX",
+   "lane": "Congress disclosures",
+   "side": "long",
+   "entry": 126.53,
+   "mark": 136.74,
+   "pnl_pct": 8.07,
+   "opened": "2026-11-25"
   }
  ],
  "worst_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1635.47,
-   "pnl_pct": -31.69,
+   "mark": 1705.31,
+   "pnl_pct": -28.77,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 58587.42,
-   "pnl_pct": -23.83,
+   "mark": 61010.0,
+   "pnl_pct": -20.68,
    "opened": "2026-09-02"
   },
   {
