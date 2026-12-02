@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-02T20:17:34Z",
+ "generated_at": "2026-12-02T21:17:32Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
- "closed_total": 525,
- "excluded_unmarkable": 130,
+ "closed_total": 526,
+ "excluded_unmarkable": 131,
  "win_rate": 0.295,
  "avg_trade_pct": -2.54,
  "open_total": 156,
- "open_avg_pct": 1.43,
+ "open_avg_pct": 1.25,
  "lanes": [
   {
    "lane": "Equity factor model",
-   "closed": 153,
-   "win_rate": 0.235,
+   "closed": 154,
+   "win_rate": 0.234,
    "avg_win_pct": 13.55,
-   "avg_loss_pct": -7.82,
-   "avg_trade_pct": -2.79
+   "avg_loss_pct": -7.8,
+   "avg_trade_pct": -2.81
   },
   {
    "lane": "Shorts (simulated)",
@@ -52,6 +52,17 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "ADAM",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 5.2,
+   "exit": 4.93,
+   "pnl_pct": -5.19,
+   "opened": "2026-11-30",
+   "closed": "2026-12-02",
+   "exit_reason": "stop"
+  },
   {
    "asset": "BURL",
    "lane": "Equity factor model",
@@ -315,20 +326,13 @@
    "opened": "2026-11-25",
    "closed": "2026-12-01",
    "exit_reason": "target"
-  },
-  {
-   "asset": "ZETA",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 31.2,
-   "exit": 34.38,
-   "pnl_pct": 10.19,
-   "opened": "2026-11-23",
-   "closed": "2026-11-30",
-   "exit_reason": "target"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "ADAM",
+   "pnl_pct": -5.19
+  },
   {
    "asset": "BURL",
    "pnl_pct": -5.62
@@ -564,31 +568,9 @@
   {
    "asset": "INTC",
    "pnl_pct": -7.19
-  },
-  {
-   "asset": "NVDA",
-   "pnl_pct": -5.88
   }
  ],
  "best_open": [
-  {
-   "asset": "IWM",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 1.87,
-   "mark": 2.38,
-   "pnl_pct": 27.27,
-   "opened": "2026-12-02"
-  },
-  {
-   "asset": "WAB",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 276.65,
-   "mark": 300.88,
-   "pnl_pct": 8.76,
-   "opened": "2026-11-23"
-  },
   {
    "asset": "ESP",
    "lane": "Equity factor model",
@@ -599,22 +581,40 @@
    "opened": "2026-11-30"
   },
   {
+   "asset": "ENSG",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 172.96,
+   "mark": 187.18,
+   "pnl_pct": 8.22,
+   "opened": "2026-08-31"
+  },
+  {
+   "asset": "WAB",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 276.65,
+   "mark": 299.39,
+   "pnl_pct": 8.22,
+   "opened": "2026-11-23"
+  },
+  {
    "asset": "EWJ",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 84.45,
-   "mark": 91.5,
-   "pnl_pct": 8.34,
+   "mark": 91.24,
+   "pnl_pct": 8.04,
    "opened": "2026-11-20"
   },
   {
-   "asset": "XLK",
-   "lane": "Macro ETFs",
+   "asset": "MSCI",
+   "lane": "Equity factor model",
    "side": "long",
-   "entry": 152.43,
-   "mark": 164.93,
-   "pnl_pct": 8.2,
-   "opened": "2026-11-20"
+   "entry": 619.03,
+   "mark": 667.71,
+   "pnl_pct": 7.86,
+   "opened": "2026-11-23"
   }
  ],
  "worst_open": [
@@ -641,8 +641,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 82.64,
-   "mark": 86.52,
-   "pnl_pct": -4.7,
+   "mark": 86.51,
+   "pnl_pct": -4.68,
    "opened": "2026-11-23"
   },
   {
@@ -650,18 +650,18 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 29.91,
-   "mark": 31.25,
-   "pnl_pct": -4.46,
+   "mark": 31.16,
+   "pnl_pct": -4.18,
    "opened": "2026-11-27"
   },
   {
-   "asset": "FXA",
-   "lane": "Macro ETFs",
+   "asset": "KREF",
+   "lane": "Equity factor model",
    "side": "long",
-   "entry": 68.44,
-   "mark": 65.56,
-   "pnl_pct": -4.22,
-   "opened": "2026-11-09"
+   "entry": 5.26,
+   "mark": 5.05,
+   "pnl_pct": -3.99,
+   "opened": "2026-11-23"
   }
  ],
  "book": {
