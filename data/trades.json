@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-02T19:17:39Z",
+ "generated_at": "2026-12-02T20:17:34Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
  "closed_total": 525,
- "excluded_unmarkable": 127,
+ "excluded_unmarkable": 130,
  "win_rate": 0.295,
  "avg_trade_pct": -2.54,
- "open_total": 159,
- "open_avg_pct": 1.12,
+ "open_total": 156,
+ "open_avg_pct": 1.43,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -572,49 +572,49 @@
  ],
  "best_open": [
   {
+   "asset": "IWM",
+   "lane": "Options (simulated)",
+   "side": "long",
+   "entry": 1.87,
+   "mark": 2.38,
+   "pnl_pct": 27.27,
+   "opened": "2026-12-02"
+  },
+  {
    "asset": "WAB",
    "lane": "Equity factor model",
    "side": "long",
    "entry": 276.65,
-   "mark": 300.38,
-   "pnl_pct": 8.58,
+   "mark": 300.88,
+   "pnl_pct": 8.76,
    "opened": "2026-11-23"
+  },
+  {
+   "asset": "ESP",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 39.41,
+   "mark": 42.77,
+   "pnl_pct": 8.54,
+   "opened": "2026-11-30"
   },
   {
    "asset": "EWJ",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 84.45,
-   "mark": 91.36,
-   "pnl_pct": 8.18,
+   "mark": 91.5,
+   "pnl_pct": 8.34,
    "opened": "2026-11-20"
-  },
-  {
-   "asset": "ENSG",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 172.96,
-   "mark": 186.96,
-   "pnl_pct": 8.09,
-   "opened": "2026-08-31"
   },
   {
    "asset": "XLK",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 152.43,
-   "mark": 164.56,
-   "pnl_pct": 7.96,
+   "mark": 164.93,
+   "pnl_pct": 8.2,
    "opened": "2026-11-20"
-  },
-  {
-   "asset": "FXA",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 71.08,
-   "mark": 65.56,
-   "pnl_pct": 7.77,
-   "opened": "2026-08-27"
   }
  ],
  "worst_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1667.41,
-   "pnl_pct": -30.36,
+   "mark": 1675.54,
+   "pnl_pct": -30.02,
    "opened": "2026-09-02"
   },
   {
@@ -632,26 +632,17 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 59459.89,
-   "pnl_pct": -22.69,
+   "mark": 59642.03,
+   "pnl_pct": -22.45,
    "opened": "2026-09-02"
-  },
-  {
-   "asset": "GLD",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 4.69,
-   "mark": 3.86,
-   "pnl_pct": -17.7,
-   "opened": "2026-11-30"
   },
   {
    "asset": "VGK",
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 82.64,
-   "mark": 86.44,
-   "pnl_pct": -4.6,
+   "mark": 86.52,
+   "pnl_pct": -4.7,
    "opened": "2026-11-23"
   },
   {
@@ -659,9 +650,18 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 29.91,
-   "mark": 31.18,
-   "pnl_pct": -4.25,
+   "mark": 31.25,
+   "pnl_pct": -4.46,
    "opened": "2026-11-27"
+  },
+  {
+   "asset": "FXA",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 68.44,
+   "mark": 65.56,
+   "pnl_pct": -4.22,
+   "opened": "2026-11-09"
   }
  ],
  "book": {
