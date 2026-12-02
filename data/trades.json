@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-02T12:17:28Z",
+ "generated_at": "2026-12-02T13:17:31Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
  "closed_total": 518,
- "excluded_unmarkable": 122,
+ "excluded_unmarkable": 123,
  "win_rate": 0.293,
  "avg_trade_pct": -2.59,
- "open_total": 162,
- "open_avg_pct": 0.83,
+ "open_total": 161,
+ "open_avg_pct": 0.9,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -619,30 +619,30 @@
  ],
  "worst_open": [
   {
-   "asset": "GLD",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 4.69,
-   "mark": 3.1,
-   "pnl_pct": -33.8,
-   "opened": "2026-11-30"
-  },
-  {
    "asset": "ETH/USD",
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1665.6,
-   "pnl_pct": -30.43,
+   "mark": 1680.86,
+   "pnl_pct": -29.79,
    "opened": "2026-09-02"
+  },
+  {
+   "asset": "GLD",
+   "lane": "Options (simulated)",
+   "side": "long",
+   "entry": 4.69,
+   "mark": 3.54,
+   "pnl_pct": -24.41,
+   "opened": "2026-11-30"
   },
   {
    "asset": "BTC/USD",
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 59610.32,
-   "pnl_pct": -22.5,
+   "mark": 59949.25,
+   "pnl_pct": -22.06,
    "opened": "2026-09-02"
   },
   {
