@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T23:17:31Z",
- "total_verified": 652,
+ "generated_at": "2026-12-02T00:17:26Z",
+ "total_verified": 654,
  "by_platform": {
+  "tiktok": 227,
   "instagram": 170,
-  "tiktok": 225,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,18 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7714490360558308621",
+   "ts": "2026-12-02T00:03:21.945112+00:00",
+   "caption": "Stop losing leads with dull chatbot replies Your chatbot needs better conversations, not more messages. Mac Steel Conversation Design Pack gives you 25 prompts for crafting chatbot"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7714469150038527263",
+   "ts": "2026-12-01T23:40:35.749469+00:00",
+   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgars6fhTeK/",
@@ -214,18 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7711939327588158733",
    "ts": "2026-11-25T03:04:21.521517+00:00",
    "caption": "Stop paying for AI. Your hardware can run it 24/7. Mac Steel's Build Your Own Agent Stack is a 14-page guide in six sections for self-hosting on what you already own. Section 4 sho"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7711892788035587358",
-   "ts": "2026-11-25T00:03:35.187211+00:00",
-   "caption": "How many hours does your routine work eat each week? Seven prompts keep your assistant consistent on job one and job four hundred. Lead scoring uses three narrow questions. Self-he"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7711871496053919006",
-   "ts": "2026-11-24T22:41:35.419562+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Summarize Video Quotes for Audio Ads \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video"
   }
  ]
 }
