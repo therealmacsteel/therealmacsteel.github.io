@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:17:31Z",
+ "generated_at": "2026-12-02T10:17:53Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
@@ -8,7 +8,7 @@
  "win_rate": 0.293,
  "avg_trade_pct": -2.59,
  "open_total": 162,
- "open_avg_pct": 0.93,
+ "open_avg_pct": 0.83,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -612,19 +612,28 @@
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 620.1,
-   "mark": 670.11,
-   "pnl_pct": 8.06,
+   "mark": 669.08,
+   "pnl_pct": 7.9,
    "opened": "2026-11-20"
   }
  ],
  "worst_open": [
   {
+   "asset": "GLD",
+   "lane": "Options (simulated)",
+   "side": "long",
+   "entry": 4.69,
+   "mark": 3.1,
+   "pnl_pct": -33.8,
+   "opened": "2026-11-30"
+  },
+  {
    "asset": "ETH/USD",
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1677.73,
-   "pnl_pct": -29.92,
+   "mark": 1665.6,
+   "pnl_pct": -30.43,
    "opened": "2026-09-02"
   },
   {
@@ -632,18 +641,9 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 60250.71,
-   "pnl_pct": -21.66,
+   "mark": 59610.32,
+   "pnl_pct": -22.5,
    "opened": "2026-09-02"
-  },
-  {
-   "asset": "GLD",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 4.69,
-   "mark": 3.8,
-   "pnl_pct": -18.98,
-   "opened": "2026-11-30"
   },
   {
    "asset": "BOTZ",
