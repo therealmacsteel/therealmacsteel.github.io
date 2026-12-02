@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-02T16:17:38Z",
+ "generated_at": "2026-12-02T17:17:36Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
- "closed_total": 523,
- "excluded_unmarkable": 126,
- "win_rate": 0.294,
- "avg_trade_pct": -2.56,
- "open_total": 161,
- "open_avg_pct": 1.11,
+ "closed_total": 524,
+ "excluded_unmarkable": 127,
+ "win_rate": 0.296,
+ "avg_trade_pct": -2.53,
+ "open_total": 160,
+ "open_avg_pct": 1.06,
  "lanes": [
   {
    "lane": "Equity factor model",
-   "closed": 151,
-   "win_rate": 0.232,
-   "avg_win_pct": 13.65,
+   "closed": 152,
+   "win_rate": 0.237,
+   "avg_win_pct": 13.55,
    "avg_loss_pct": -7.84,
-   "avg_trade_pct": -2.86
+   "avg_trade_pct": -2.78
   },
   {
    "lane": "Shorts (simulated)",
@@ -52,6 +52,17 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "AROC",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 26.59,
+   "exit": 29.26,
+   "pnl_pct": 10.06,
+   "opened": "2026-11-23",
+   "closed": "2026-12-02",
+   "exit_reason": "target"
+  },
   {
    "asset": "MU",
    "lane": "Congress disclosures",
@@ -315,20 +326,13 @@
    "opened": "2026-11-23",
    "closed": "2026-11-30",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "FLO",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 5.17,
-   "exit": 4.88,
-   "pnl_pct": -5.6,
-   "opened": "2026-11-30",
-   "closed": "2026-11-30",
-   "exit_reason": "stop"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "AROC",
+   "pnl_pct": 10.06
+  },
   {
    "asset": "MU",
    "pnl_pct": 10.23
@@ -564,10 +568,6 @@
   {
    "asset": "UEC",
    "pnl_pct": -10.28
-  },
-  {
-   "asset": "SSYS",
-   "pnl_pct": -7.82
   }
  ],
  "best_open": [
@@ -576,26 +576,26 @@
    "lane": "Equity factor model",
    "side": "long",
    "entry": 276.65,
-   "mark": 303.55,
-   "pnl_pct": 9.72,
+   "mark": 301.23,
+   "pnl_pct": 8.88,
    "opened": "2026-11-23"
   },
   {
-   "asset": "AROC",
+   "asset": "ESP",
    "lane": "Equity factor model",
    "side": "long",
-   "entry": 26.59,
-   "mark": 29.05,
-   "pnl_pct": 9.27,
-   "opened": "2026-11-23"
+   "entry": 39.41,
+   "mark": 42.72,
+   "pnl_pct": 8.4,
+   "opened": "2026-11-30"
   },
   {
    "asset": "EWJ",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 84.45,
-   "mark": 91.25,
-   "pnl_pct": 8.05,
+   "mark": 91.32,
+   "pnl_pct": 8.13,
    "opened": "2026-11-20"
   },
   {
@@ -612,8 +612,8 @@
    "lane": "Congress disclosures",
    "side": "long",
    "entry": 502.43,
-   "mark": 541.3,
-   "pnl_pct": 7.74,
+   "mark": 540.15,
+   "pnl_pct": 7.51,
    "opened": "2026-09-10"
   }
  ],
@@ -650,18 +650,18 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 82.64,
-   "mark": 86.7,
-   "pnl_pct": -4.92,
+   "mark": 86.39,
+   "pnl_pct": -4.54,
    "opened": "2026-11-23"
   },
   {
-   "asset": "XLE",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 61.31,
-   "mark": 64.14,
-   "pnl_pct": -4.61,
-   "opened": "2026-11-18"
+   "asset": "BURL",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 245.16,
+   "mark": 234.43,
+   "pnl_pct": -4.38,
+   "opened": "2026-11-30"
   }
  ],
  "book": {
