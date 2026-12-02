@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T22:17:30Z",
- "total_verified": 657,
+ "generated_at": "2026-12-02T23:17:33Z",
+ "total_verified": 658,
  "by_platform": {
-  "tiktok": 229,
+  "tiktok": 230,
   "instagram": 171,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7714840172143119646",
+   "ts": "2026-12-02T22:41:32.025389+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOU"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714762857879031070",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7712242617626840351",
    "ts": "2026-11-25T22:41:36.962800+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Improving Memory Systems for Long-Term Information Retention \u2192 Integrating Multi-Step Workflows for Complex Processes \u2192 Desig"
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/lqEdf63bKdU",
-   "ts": "2026-11-25T22:17:38.725274+00:00",
-   "caption": "Stop paying for SaaS automation. Want a scheduled AI system that runs on your machine without monthly fees? Mac Steels blueprint pack gives you 5 real workflows from a working AI b"
   }
  ]
 }
