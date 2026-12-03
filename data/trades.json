@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:17:51Z",
+ "generated_at": "2026-12-03T10:17:27Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
@@ -8,7 +8,7 @@
  "win_rate": 0.295,
  "avg_trade_pct": -2.54,
  "open_total": 157,
- "open_avg_pct": 1.09,
+ "open_avg_pct": 1.01,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1665.91,
-   "pnl_pct": -30.42,
+   "mark": 1533.46,
+   "pnl_pct": -35.95,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 59404.21,
-   "pnl_pct": -22.76,
+   "mark": 53577.33,
+   "pnl_pct": -30.34,
    "opened": "2026-09-02"
   },
   {
