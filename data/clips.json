@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T22:17:29Z",
- "total_verified": 662,
+ "generated_at": "2026-12-03T23:17:29Z",
+ "total_verified": 663,
  "by_platform": {
-  "tiktok": 233,
+  "tiktok": 234,
   "instagram": 172,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715211277831834893",
+   "ts": "2026-12-03T22:41:30.884592+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Integrating Multi-Step Workflows for Complex Processes \u2192 Designing a Fault-Tolerant System for Error Recovery \u2192 Implementing "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715134016579472670",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7712634851689516318",
    "ts": "2026-11-27T00:03:04.816450+00:00",
    "caption": "Can you stop overriding your exits? One week, 8 positions, only 5 finished the full round trip. $10.02 realized. Take profit at +3%, stop at -2%. No human overrides. The worst trad"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7712613705107705118",
-   "ts": "2026-11-26T22:41:38.458798+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
   }
  ]
 }
