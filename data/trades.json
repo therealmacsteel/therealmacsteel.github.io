@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03T13:17:29Z",
+ "generated_at": "2026-12-03T14:17:33Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
- "closed_total": 526,
- "excluded_unmarkable": 131,
- "win_rate": 0.295,
- "avg_trade_pct": -2.54,
- "open_total": 157,
- "open_avg_pct": 1.01,
+ "closed_total": 527,
+ "excluded_unmarkable": 132,
+ "win_rate": 0.294,
+ "avg_trade_pct": -2.55,
+ "open_total": 159,
+ "open_avg_pct": 1.06,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -36,11 +36,11 @@
   },
   {
    "lane": "Congress disclosures",
-   "closed": 64,
-   "win_rate": 0.344,
+   "closed": 65,
+   "win_rate": 0.338,
    "avg_win_pct": 12.04,
-   "avg_loss_pct": -7.24,
-   "avg_trade_pct": -0.61
+   "avg_loss_pct": -7.22,
+   "avg_trade_pct": -0.7
   },
   {
    "lane": "Options (simulated)",
@@ -52,6 +52,17 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "NVDA",
+   "lane": "Congress disclosures",
+   "side": "long",
+   "entry": 157.29,
+   "exit": 147.11,
+   "pnl_pct": -6.47,
+   "opened": "2026-12-01",
+   "closed": "2026-12-03",
+   "exit_reason": "stop"
+  },
   {
    "asset": "ADAM",
    "lane": "Equity factor model",
@@ -315,20 +326,13 @@
    "opened": "2026-11-19",
    "closed": "2026-12-01",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "NVDA",
-   "lane": "Congress disclosures",
-   "side": "long",
-   "entry": 141.95,
-   "exit": 157.29,
-   "pnl_pct": 10.81,
-   "opened": "2026-11-25",
-   "closed": "2026-12-01",
-   "exit_reason": "target"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "NVDA",
+   "pnl_pct": -6.47
+  },
   {
    "asset": "ADAM",
    "pnl_pct": -5.19
@@ -564,10 +568,6 @@
   {
    "asset": "SPCX",
    "pnl_pct": -6.06
-  },
-  {
-   "asset": "INTC",
-   "pnl_pct": -7.19
   }
  ],
  "best_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1533.46,
-   "pnl_pct": -35.95,
+   "mark": 1546.15,
+   "pnl_pct": -35.42,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 53577.33,
-   "pnl_pct": -30.34,
+   "mark": 52110.71,
+   "pnl_pct": -32.25,
    "opened": "2026-09-02"
   },
   {
