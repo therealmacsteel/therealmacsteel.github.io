@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T17:17:29Z",
- "total_verified": 660,
+ "generated_at": "2026-12-03T18:17:32Z",
+ "total_verified": 662,
  "by_platform": {
-  "tiktok": 232,
-  "instagram": 171,
+  "tiktok": 233,
+  "instagram": 172,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,18 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715134016579472670",
+   "ts": "2026-12-03T17:41:42.028541+00:00",
+   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgfgx6xMIA9/",
+   "ts": "2026-12-03T17:40:53.268001+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714908189782723871",
@@ -214,18 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7712613705107705118",
    "ts": "2026-11-26T22:41:38.458798+00:00",
    "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7712536378063506719",
-   "ts": "2026-11-26T17:41:38.080813+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Summarize Video Discussions for Podcast Transcripts \u2192 Summarize Video Quotes for Audio Ads \u2192 Generate Webinar Promos from Vid"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7712310189130665229",
-   "ts": "2026-11-26T03:03:17.294550+00:00",
-   "caption": "One long video, 25 posts? Stop cutting clips by hand. Use 25 prompts to turn your long video into short clips, blogs, and more. Saves hours per video. Mac Steel Repurposing Pack."
   }
  ]
 }
