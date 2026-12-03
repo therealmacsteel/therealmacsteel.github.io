@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T20:17:39Z",
+ "generated_at": "2026-12-03T21:17:34Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
@@ -8,7 +8,7 @@
  "win_rate": 0.298,
  "avg_trade_pct": -2.22,
  "open_total": 154,
- "open_avg_pct": 1.24,
+ "open_avg_pct": 1.23,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -576,8 +576,8 @@
    "lane": "Equity factor model",
    "side": "long",
    "entry": 276.65,
-   "mark": 302.81,
-   "pnl_pct": 9.46,
+   "mark": 302.0,
+   "pnl_pct": 9.16,
    "opened": "2026-11-23"
   },
   {
@@ -594,17 +594,8 @@
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 84.45,
-   "mark": 91.76,
-   "pnl_pct": 8.66,
-   "opened": "2026-11-20"
-  },
-  {
-   "asset": "QQQ",
-   "lane": "Macro ETFs",
-   "side": "long",
-   "entry": 620.1,
-   "mark": 672.38,
-   "pnl_pct": 8.43,
+   "mark": 91.84,
+   "pnl_pct": 8.75,
    "opened": "2026-11-20"
   },
   {
@@ -612,9 +603,18 @@
    "lane": "Equity factor model",
    "side": "long",
    "entry": 172.96,
-   "mark": 187.32,
-   "pnl_pct": 8.31,
+   "mark": 187.76,
+   "pnl_pct": 8.56,
    "opened": "2026-08-31"
+  },
+  {
+   "asset": "QQQ",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 620.1,
+   "mark": 671.82,
+   "pnl_pct": 8.34,
+   "opened": "2026-11-20"
   }
  ],
  "worst_open": [
@@ -642,7 +642,7 @@
    "side": "short",
    "entry": 82.64,
    "mark": 86.42,
-   "pnl_pct": -4.57,
+   "pnl_pct": -4.58,
    "opened": "2026-11-23"
   },
   {
@@ -650,8 +650,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 58.08,
-   "mark": 60.55,
-   "pnl_pct": -4.26,
+   "mark": 60.57,
+   "pnl_pct": -4.29,
    "opened": "2026-11-23"
   },
   {
@@ -660,7 +660,7 @@
    "side": "long",
    "entry": 28.23,
    "mark": 27.07,
-   "pnl_pct": -4.09,
+   "pnl_pct": -4.11,
    "opened": "2026-11-19"
   }
  ],
