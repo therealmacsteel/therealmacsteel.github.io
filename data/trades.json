@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:17:36Z",
+ "generated_at": "2026-12-03T20:17:39Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
@@ -8,7 +8,7 @@
  "win_rate": 0.298,
  "avg_trade_pct": -2.22,
  "open_total": 154,
- "open_avg_pct": 1.23,
+ "open_avg_pct": 1.24,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -576,35 +576,35 @@
    "lane": "Equity factor model",
    "side": "long",
    "entry": 276.65,
-   "mark": 303.71,
-   "pnl_pct": 9.78,
+   "mark": 302.81,
+   "pnl_pct": 9.46,
    "opened": "2026-11-23"
-  },
-  {
-   "asset": "EWJ",
-   "lane": "Macro ETFs",
-   "side": "long",
-   "entry": 84.45,
-   "mark": 91.71,
-   "pnl_pct": 8.6,
-   "opened": "2026-11-20"
   },
   {
    "asset": "EWZ",
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 34.48,
-   "mark": 31.52,
-   "pnl_pct": 8.58,
+   "mark": 31.36,
+   "pnl_pct": 9.05,
    "opened": "2026-11-27"
+  },
+  {
+   "asset": "EWJ",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 84.45,
+   "mark": 91.76,
+   "pnl_pct": 8.66,
+   "opened": "2026-11-20"
   },
   {
    "asset": "QQQ",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 620.1,
-   "mark": 670.9,
-   "pnl_pct": 8.19,
+   "mark": 672.38,
+   "pnl_pct": 8.43,
    "opened": "2026-11-20"
   },
   {
@@ -612,8 +612,8 @@
    "lane": "Equity factor model",
    "side": "long",
    "entry": 172.96,
-   "mark": 186.88,
-   "pnl_pct": 8.05,
+   "mark": 187.32,
+   "pnl_pct": 8.31,
    "opened": "2026-08-31"
   }
  ],
@@ -641,8 +641,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 82.64,
-   "mark": 86.44,
-   "pnl_pct": -4.6,
+   "mark": 86.42,
+   "pnl_pct": -4.57,
    "opened": "2026-11-23"
   },
   {
@@ -650,8 +650,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 58.08,
-   "mark": 60.4,
-   "pnl_pct": -3.99,
+   "mark": 60.55,
+   "pnl_pct": -4.26,
    "opened": "2026-11-23"
   },
   {
@@ -659,8 +659,8 @@
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 28.23,
-   "mark": 27.11,
-   "pnl_pct": -3.97,
+   "mark": 27.07,
+   "pnl_pct": -4.09,
    "opened": "2026-11-19"
   }
  ],
