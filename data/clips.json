@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T17:17:30Z",
- "total_verified": 665,
+ "generated_at": "2026-12-04T18:17:33Z",
+ "total_verified": 667,
  "by_platform": {
-  "tiktok": 236,
-  "instagram": 172,
+  "tiktok": 237,
+  "instagram": 173,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,18 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715505090693516575",
+   "ts": "2026-12-04T17:41:42.884765+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Summarize Video Quotes for Audio Ads \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video"
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgiFhBJhCAn/",
+   "ts": "2026-12-04T17:40:59.099023+00:00",
+   "caption": "Do you override exits on 8 trades a week? When you let emotion replace a hard rule, you lose the edge a 3% take profit rule delivered in a paper\u2011trading week (July 6\u201110 2026) that "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715278978877017374",
@@ -214,18 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713006101792328990",
    "ts": "2026-11-28T00:04:04.895301+00:00",
    "caption": "Want 25 prompts that make your chatbot actually sound human? Most bots feel stiff because the dialogue was never designed. Mac Steel's Chatbot Conversation Design Pack gives you pr"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7712984758015331614",
-   "ts": "2026-11-27T22:41:33.481599+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast Transcripts \u2192 Summarize Video Quotes fo"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7712907491327085854",
-   "ts": "2026-11-27T17:41:47.038145+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Tool Integration for Enhanced Agent Functionality \u2192 Output Formatting for Consistent and Informative Reporting \u2192 Personalizin"
   }
  ]
 }
