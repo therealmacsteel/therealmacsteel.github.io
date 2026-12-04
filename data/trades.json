@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:17:28Z",
+ "generated_at": "2026-12-04T10:17:32Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
@@ -8,7 +8,7 @@
  "win_rate": 0.298,
  "avg_trade_pct": -2.22,
  "open_total": 154,
- "open_avg_pct": 1.22,
+ "open_avg_pct": 1.15,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -612,8 +612,8 @@
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 620.1,
-   "mark": 672.63,
-   "pnl_pct": 8.47,
+   "mark": 671.97,
+   "pnl_pct": 8.36,
    "opened": "2026-11-20"
   }
  ],
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1654.6,
-   "pnl_pct": -30.89,
+   "mark": 1545.4,
+   "pnl_pct": -35.45,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 54185.3,
-   "pnl_pct": -29.55,
+   "mark": 50335.79,
+   "pnl_pct": -34.55,
    "opened": "2026-09-02"
   },
   {
