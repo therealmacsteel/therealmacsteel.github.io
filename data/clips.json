@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T22:17:29Z",
- "total_verified": 668,
+ "generated_at": "2026-12-04T23:17:31Z",
+ "total_verified": 669,
  "by_platform": {
+  "tiktok": 238,
   "instagram": 174,
-  "tiktok": 237,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715582363979238686",
+   "ts": "2026-12-04T22:41:36.788082+00:00",
+   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgiaSgZhUTz/",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/DgSowMthYJq/",
    "ts": "2026-11-28T16:03:05.049629+00:00",
    "caption": "$3.8 billion first-day sales You see record retail sales for one game."
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713052947852119310",
-   "ts": "2026-11-28T03:05:32.677109+00:00",
-   "caption": "Steel Trades book +1.18% vs SPY +2.15% this week. Paper account. Every trade and every loss is on the Steel Trades page. Paper account, not advice. Every trade:"
   }
  ]
 }
