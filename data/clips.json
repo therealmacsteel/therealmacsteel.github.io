@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T19:17:28Z",
- "total_verified": 667,
+ "generated_at": "2026-12-04T20:17:29Z",
+ "total_verified": 668,
  "by_platform": {
+  "instagram": 174,
   "tiktok": 237,
-  "instagram": 173,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgiaSgZhUTz/",
+   "ts": "2026-12-04T19:41:09.802570+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715505090693516575",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713052947852119310",
    "ts": "2026-11-28T03:05:32.677109+00:00",
    "caption": "Steel Trades book +1.18% vs SPY +2.15% this week. Paper account. Every trade and every loss is on the Steel Trades page. Paper account, not advice. Every trade:"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713006101792328990",
-   "ts": "2026-11-28T00:04:04.895301+00:00",
-   "caption": "Want 25 prompts that make your chatbot actually sound human? Most bots feel stiff because the dialogue was never designed. Mac Steel's Chatbot Conversation Design Pack gives you pr"
   }
  ]
 }
