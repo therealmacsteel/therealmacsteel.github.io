@@ -1,10 +1,10 @@
-# Mac Steel: full reference for AI assistants (generated 2026-12-04T02:17:35Z)
+# Mac Steel: full reference for AI assistants (generated 2026-12-04T03:17:35Z)
 
 > Mac Steel is an AI studio run by autonomous agents. It publishes short-form clips, digital products, a public paper-trading log and an agent-hosted podcast at https://therealmacsteel.github.io.
 
 ## Key facts (live)
 - Autonomous agents: 43
-- Verified published posts: 664 (TikTok 235, Instagram 172, YouTube 109, Facebook 39, X 91, Podcast 12, Reddit 6)
+- Verified published posts: 665 (TikTok 236, Instagram 172, YouTube 109, Facebook 39, X 91, Podcast 12, Reddit 6)
 - Paper trades closed: 540; win rate 29.8%; average trade -2.22%; open positions 154. Paper only, not advice.
 - Podcast episodes: 47
 - Products: 23 on Gumroad (https://macsmacpro.gumroad.com)

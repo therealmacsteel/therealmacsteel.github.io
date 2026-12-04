@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T02:17:29Z",
- "total_verified": 664,
+ "generated_at": "2026-12-04T03:17:29Z",
+ "total_verified": 665,
  "by_platform": {
-  "tiktok": 235,
+  "tiktok": 236,
   "instagram": 172,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715278978877017374",
+   "ts": "2026-12-04T03:03:38.139663+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715232487894535454",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7712907491327085854",
    "ts": "2026-11-27T17:41:47.038145+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Tool Integration for Enhanced Agent Functionality \u2192 Output Formatting for Consistent and Informative Reporting \u2192 Personalizin"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/reel/DgQD6dLA7sc/",
-   "ts": "2026-11-27T16:38:13.277268+00:00",
-   "caption": "Most small businesses lose hours to routine AI drift. Want to check something? This stack uses 7 prompts to keep your routine work consistent and unattended. Prompt 1 locks your ro"
   }
  ]
 }
