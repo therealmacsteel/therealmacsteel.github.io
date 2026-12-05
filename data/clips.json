@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T17:17:26Z",
- "total_verified": 671,
+ "generated_at": "2026-12-05T18:17:28Z",
+ "total_verified": 672,
  "by_platform": {
+  "tiktok": 240,
   "instagram": 175,
-  "tiktok": 239,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715876171568712990",
+   "ts": "2026-12-05T17:41:41.074021+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Output Formatting for Consistent and Informative Reporting \u2192 Personalizing Agent Identities for Enhanced Engagement \u2192 Agent S"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgkqfq3ulV9/",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713355863540370718",
    "ts": "2026-11-28T22:41:39.727958+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Designing a Distributed Ledger for Secure Data Sharing \u2192 Autonomous Agent Training Data Generation \u2192 Autonomous Agent Evaluat"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/reel/DgS9mRqJbck/",
-   "ts": "2026-11-28T20:38:25.324881+00:00",
-   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
   }
  ]
 }
