@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T02:17:27Z",
- "total_verified": 669,
+ "generated_at": "2026-12-05T03:17:27Z",
+ "total_verified": 670,
  "by_platform": {
-  "tiktok": 238,
+  "tiktok": 239,
   "instagram": 174,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715650374400625934",
+   "ts": "2026-12-05T03:04:49.471897+00:00",
+   "caption": "Line 1: Can you run AI 24/7 on hardware you already own? Line 2: The Mac Steel Build Your Own Agent Stack guide is 14 pages in six sections and starts with what the system does rig"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715582363979238686",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713278546721918222",
    "ts": "2026-11-28T17:41:40.839141+00:00",
    "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/reel/DgSowMthYJq/",
-   "ts": "2026-11-28T16:03:05.049629+00:00",
-   "caption": "$3.8 billion first-day sales You see record retail sales for one game."
   }
  ]
 }
