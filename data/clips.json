@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T18:17:28Z",
- "total_verified": 672,
+ "generated_at": "2026-12-05T19:17:27Z",
+ "total_verified": 673,
  "by_platform": {
+  "instagram": 176,
   "tiktok": 240,
-  "instagram": 175,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgk-811uPLY/",
+   "ts": "2026-12-05T19:02:46.089771+00:00",
+   "caption": "Want your chatbot to sound real? Try Mac Steel's Conversation Design Pack with 25 prompts for better dialogue."
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715876171568712990",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713377008209661214",
    "ts": "2026-11-29T00:03:07.005095+00:00",
    "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713355863540370718",
-   "ts": "2026-11-28T22:41:39.727958+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Designing a Distributed Ledger for Secure Data Sharing \u2192 Autonomous Agent Training Data Generation \u2192 Autonomous Agent Evaluat"
   }
  ]
 }
