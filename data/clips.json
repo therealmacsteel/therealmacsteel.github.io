@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T02:17:23Z",
- "total_verified": 675,
+ "generated_at": "2026-12-06T03:17:25Z",
+ "total_verified": 676,
  "by_platform": {
-  "tiktok": 242,
+  "tiktok": 243,
   "instagram": 176,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7716021285075160351",
+   "ts": "2026-12-06T03:04:15.180036+00:00",
+   "caption": "Stop copying 200 prompts. Use 7. Your routine work can run unattended with Mac Steel\u2019s 7 Prompts from a live agent stack. Job 400 behaves like job 1. Get the cause of failures, not"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715974748810792223",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713747874948893983",
    "ts": "2026-11-30T00:02:51.745004+00:00",
    "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713744160309693727",
-   "ts": "2026-11-29T23:48:26.677959+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast"
   }
  ]
 }
