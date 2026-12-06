@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T17:17:27Z",
- "total_verified": 676,
+ "generated_at": "2026-12-06T18:17:36Z",
+ "total_verified": 678,
  "by_platform": {
-  "tiktok": 243,
-  "instagram": 176,
+  "tiktok": 244,
+  "instagram": 177,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,18 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7716247231355014431",
+   "ts": "2026-12-06T17:41:41.626958+00:00",
+   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgnPTv-zMRW/",
+   "ts": "2026-12-06T17:41:30.576810+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716021285075160351",
@@ -214,18 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713795023598390541",
    "ts": "2026-11-30T03:05:11.306120+00:00",
    "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713750464872926495",
-   "ts": "2026-11-30T00:12:16.860009+00:00",
-   "caption": "Does your self-hosted AI run 24/7 on hardware you already own? It is a 14 page guide in six sections. Section 4 shows the scheduling commands you actually use and how jobs group so"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713747874948893983",
-   "ts": "2026-11-30T00:02:51.745004+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
   }
  ]
 }
