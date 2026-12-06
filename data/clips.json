@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T23:17:24Z",
- "total_verified": 674,
+ "generated_at": "2026-12-06T00:17:27Z",
+ "total_verified": 675,
  "by_platform": {
-  "tiktok": 241,
+  "tiktok": 242,
   "instagram": 176,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7715974748810792223",
+   "ts": "2026-12-06T00:03:43.750357+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715953430979824927",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7713744160309693727",
    "ts": "2026-11-29T23:48:26.677959+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713423561922186527",
-   "ts": "2026-11-29T03:03:42.376353+00:00",
-   "caption": "Why do most prompt packs leave you guessing? 25 prompts, each with when to use it, expected output, failure mode, and fix. No hollow templates. Real failure cases, like a health ch"
   }
  ]
 }
