@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T22:17:30Z",
- "total_verified": 678,
+ "generated_at": "2026-12-06T23:18:36Z",
+ "total_verified": 679,
  "by_platform": {
-  "tiktok": 244,
+  "tiktok": 245,
   "instagram": 177,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7716324527990394142",
+   "ts": "2026-12-06T22:41:32.784688+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Training Data Generation \u2192 Autonomous Agent Evaluation Metrics for Effective Performance Assessment \u2192 Error "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716247231355014431",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/DgXyZ2NTC-u/",
    "ts": "2026-11-30T17:08:15.712870+00:00",
    "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7713795023598390541",
-   "ts": "2026-11-30T03:05:11.306120+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
   }
  ]
 }
