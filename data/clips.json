@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T02:17:28Z",
- "total_verified": 680,
+ "generated_at": "2026-12-07T03:17:28Z",
+ "total_verified": 681,
  "by_platform": {
-  "tiktok": 246,
+  "tiktok": 247,
   "instagram": 177,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7716392280747150622",
+   "ts": "2026-12-07T03:03:58.906413+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716346256452308238",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/DgYHFb6oai1/",
    "ts": "2026-11-30T19:08:46.810058+00:00",
    "caption": "One long video, 25 prompts \u2014 how many posts can you squeeze from your next upload? Mac Steel gives you 25 repurposing prompts that turn one long video into short clips, blog posts,"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7714020717146262814",
-   "ts": "2026-11-30T17:41:39.192760+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Transparency and Explainability for Improved Trust \u2192 Autonomous Agent Integration with Humans for Enhanced C"
   }
  ]
 }
