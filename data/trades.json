@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-07T19:17:38Z",
+ "generated_at": "2026-12-07T20:17:36Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
- "closed_total": 559,
+ "closed_total": 561,
  "excluded_unmarkable": 146,
- "win_rate": 0.299,
- "avg_trade_pct": -2.15,
- "open_total": 169,
- "open_avg_pct": 0.55,
+ "win_rate": 0.298,
+ "avg_trade_pct": -2.16,
+ "open_total": 167,
+ "open_avg_pct": 0.59,
  "lanes": [
   {
    "lane": "Equity factor model",
-   "closed": 161,
-   "win_rate": 0.236,
+   "closed": 163,
+   "win_rate": 0.233,
    "avg_win_pct": 13.38,
-   "avg_loss_pct": -7.7,
-   "avg_trade_pct": -2.73
+   "avg_loss_pct": -7.67,
+   "avg_trade_pct": -2.76
   },
   {
    "lane": "Shorts (simulated)",
@@ -52,6 +52,28 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "KREF",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 5.32,
+   "exit": 5.04,
+   "pnl_pct": -5.17,
+   "opened": "2026-12-07",
+   "closed": "2026-12-07",
+   "exit_reason": "stop"
+  },
+  {
+   "asset": "CRF",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 5.41,
+   "exit": 5.11,
+   "pnl_pct": -5.55,
+   "opened": "2026-11-30",
+   "closed": "2026-12-07",
+   "exit_reason": "stop"
+  },
   {
    "asset": "OKTA",
    "lane": "Equity factor model",
@@ -304,31 +326,17 @@
    "opened": "2026-11-27",
    "closed": "2026-12-03",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "XLK",
-   "lane": "Macro ETFs",
-   "side": "long",
-   "entry": 152.43,
-   "exit": 167.75,
-   "pnl_pct": 10.05,
-   "opened": "2026-11-20",
-   "closed": "2026-12-03",
-   "exit_reason": "target"
-  },
-  {
-   "asset": "MLM",
-   "lane": "Congress disclosures",
-   "side": "long",
-   "entry": 502.43,
-   "exit": 553.19,
-   "pnl_pct": 10.1,
-   "opened": "2026-09-10",
-   "closed": "2026-12-03",
-   "exit_reason": "target"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "KREF",
+   "pnl_pct": -5.17
+  },
+  {
+   "asset": "CRF",
+   "pnl_pct": -5.55
+  },
   {
    "asset": "OKTA",
    "pnl_pct": -5.14
@@ -560,14 +568,6 @@
   {
    "asset": "NVDA",
    "pnl_pct": 10.81
-  },
-  {
-   "asset": "ZETA",
-   "pnl_pct": 10.19
-  },
-  {
-   "asset": "CRMD",
-   "pnl_pct": -5.66
   }
  ],
  "best_open": [
@@ -576,8 +576,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 34.48,
-   "mark": 31.29,
-   "pnl_pct": 9.25,
+   "mark": 31.07,
+   "pnl_pct": 9.9,
    "opened": "2026-11-27"
   },
   {
@@ -590,31 +590,31 @@
    "opened": "2026-08-27"
   },
   {
-   "asset": "SMH",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 457.84,
-   "mark": 423.05,
-   "pnl_pct": 7.6,
-   "opened": "2026-12-02"
-  },
-  {
    "asset": "DBA",
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 28.61,
-   "mark": 26.47,
-   "pnl_pct": 7.46,
+   "mark": 26.43,
+   "pnl_pct": 7.6,
    "opened": "2026-08-27"
   },
   {
-   "asset": "NVDA",
+   "asset": "SMH",
    "lane": "Shorts (simulated)",
    "side": "short",
-   "entry": 139.75,
-   "mark": 129.78,
-   "pnl_pct": 7.13,
-   "opened": "2026-12-04"
+   "entry": 457.84,
+   "mark": 423.11,
+   "pnl_pct": 7.59,
+   "opened": "2026-12-02"
+  },
+  {
+   "asset": "MSCI",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 619.03,
+   "mark": 661.24,
+   "pnl_pct": 6.82,
+   "opened": "2026-11-23"
   }
  ],
  "worst_open": [
@@ -646,15 +646,6 @@
    "opened": "2026-12-04"
   },
   {
-   "asset": "CRF",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 5.41,
-   "mark": 5.14,
-   "pnl_pct": -4.9,
-   "opened": "2026-11-30"
-  },
-  {
    "asset": "FXA",
    "lane": "Macro ETFs",
    "side": "long",
@@ -662,6 +653,15 @@
    "mark": 65.16,
    "pnl_pct": -4.8,
    "opened": "2026-11-09"
+  },
+  {
+   "asset": "ACN",
+   "lane": "Congress disclosures",
+   "side": "long",
+   "entry": 260.52,
+   "mark": 249.76,
+   "pnl_pct": -4.13,
+   "opened": "2026-12-04"
   }
  ],
  "book": {
