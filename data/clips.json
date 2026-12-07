@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T17:17:30Z",
- "total_verified": 682,
+ "generated_at": "2026-12-07T18:17:31Z",
+ "total_verified": 683,
  "by_platform": {
+  "tiktok": 248,
   "instagram": 178,
-  "tiktok": 247,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7716618331838598431",
+   "ts": "2026-12-07T17:41:38.803008+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast Transcripts \u2192 Summarize Video Quotes fo"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgp0Pdsxg5N/",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714165814215101710",
    "ts": "2026-12-01T03:03:56.646452+00:00",
    "caption": "Want your content pipeline scheduled without a SaaS subscription? Three to eight minutes turns one topic into posts for five social platforms using Mac Steel blueprints. Step-by-st"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7714119329490521375",
-   "ts": "2026-12-01T00:04:25.547090+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
   }
  ]
 }
