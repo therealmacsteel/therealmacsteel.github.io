@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-07T21:17:33Z",
+ "generated_at": "2026-12-07T22:17:36Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
- "closed_total": 562,
+ "closed_total": 563,
  "excluded_unmarkable": 146,
- "win_rate": 0.299,
- "avg_trade_pct": -2.14,
- "open_total": 167,
- "open_avg_pct": 0.51,
+ "win_rate": 0.298,
+ "avg_trade_pct": -2.22,
+ "open_total": 168,
+ "open_avg_pct": 0.65,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -44,14 +44,25 @@
   },
   {
    "lane": "Options (simulated)",
-   "closed": 23,
-   "win_rate": 0.261,
+   "closed": 24,
+   "win_rate": 0.25,
    "avg_win_pct": 57.81,
-   "avg_loss_pct": -50.9,
-   "avg_trade_pct": -22.54
+   "avg_loss_pct": -50.81,
+   "avg_trade_pct": -23.66
   }
  ],
  "recent_closed": [
+  {
+   "asset": "IWM",
+   "lane": "Options (simulated)",
+   "side": "long",
+   "entry": 4.46,
+   "exit": 2.26,
+   "pnl_pct": -49.27,
+   "opened": "2026-12-04",
+   "closed": "2026-12-07",
+   "exit_reason": "stop"
+  },
   {
    "asset": "EWZ",
    "lane": "Shorts (simulated)",
@@ -315,20 +326,13 @@
    "opened": "2026-12-01",
    "closed": "2026-12-03",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "RIG",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 5.22,
-   "exit": 4.96,
-   "pnl_pct": -5.17,
-   "opened": "2026-11-30",
-   "closed": "2026-12-03",
-   "exit_reason": "stop"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "IWM",
+   "pnl_pct": -49.27
+  },
   {
    "asset": "EWZ",
    "pnl_pct": 10.05
@@ -564,10 +568,6 @@
   {
    "asset": "XME",
    "pnl_pct": -5.13
-  },
-  {
-   "asset": "COPX",
-   "pnl_pct": -5.86
   }
  ],
  "best_open": [
@@ -619,31 +619,22 @@
  ],
  "worst_open": [
   {
-   "asset": "BTC/USD",
-   "lane": "Crypto",
-   "side": "long",
-   "entry": 76912.71,
-   "mark": 46220.7,
-   "pnl_pct": -39.9,
-   "opened": "2026-09-02"
-  },
-  {
    "asset": "ETH/USD",
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1445.02,
-   "pnl_pct": -39.64,
+   "mark": 1449.35,
+   "pnl_pct": -39.46,
    "opened": "2026-09-02"
   },
   {
-   "asset": "IWM",
-   "lane": "Options (simulated)",
+   "asset": "BTC/USD",
+   "lane": "Crypto",
    "side": "long",
-   "entry": 4.46,
-   "mark": 3.44,
-   "pnl_pct": -22.9,
-   "opened": "2026-12-04"
+   "entry": 76912.71,
+   "mark": 47429.25,
+   "pnl_pct": -38.33,
+   "opened": "2026-09-02"
   },
   {
    "asset": "ACN",
@@ -662,6 +653,15 @@
    "mark": 65.16,
    "pnl_pct": -4.8,
    "opened": "2026-11-09"
+  },
+  {
+   "asset": "SIBN",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 25.77,
+   "mark": 24.68,
+   "pnl_pct": -4.25,
+   "opened": "2026-12-07"
   }
  ],
  "book": {
