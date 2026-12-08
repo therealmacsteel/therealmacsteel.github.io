@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T23:17:27Z",
- "total_verified": 685,
+ "generated_at": "2026-12-08T00:17:26Z",
+ "total_verified": 686,
  "by_platform": {
-  "tiktok": 249,
+  "tiktok": 250,
   "instagram": 179,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7716716874997763358",
+   "ts": "2026-12-08T00:03:26.315598+00:00",
+   "caption": "25 prompts for your chatbot dialogue Your business gets better conversations with Mac Steel's Chatbot Conversation Design Pack. 25 prompts built for engaging chatbot dialogue. Stop"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716695602804903181",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714391821048204575",
    "ts": "2026-12-01T17:41:37.127803+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/reel/DgaXXN5vq-W/",
-   "ts": "2026-12-01T17:40:33.002409+00:00",
-   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
   }
  ]
 }
