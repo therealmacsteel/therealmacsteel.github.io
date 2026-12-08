@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:17:40Z",
+ "generated_at": "2026-12-08T21:17:43Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
@@ -8,7 +8,7 @@
  "win_rate": 0.296,
  "avg_trade_pct": -2.25,
  "open_total": 163,
- "open_avg_pct": 0.76,
+ "open_avg_pct": 0.75,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -576,9 +576,18 @@
    "lane": "Equity factor model",
    "side": "long",
    "entry": 39.64,
-   "mark": 43.48,
-   "pnl_pct": 9.69,
+   "mark": 43.38,
+   "pnl_pct": 9.43,
    "opened": "2026-11-30"
+  },
+  {
+   "asset": "APP",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 397.23,
+   "mark": 433.21,
+   "pnl_pct": 9.06,
+   "opened": "2026-12-07"
   },
   {
    "asset": "FXA",
@@ -590,21 +599,12 @@
    "opened": "2026-08-27"
   },
   {
-   "asset": "MSCI",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 619.03,
-   "mark": 668.37,
-   "pnl_pct": 7.97,
-   "opened": "2026-11-23"
-  },
-  {
    "asset": "DBA",
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 28.61,
-   "mark": 26.34,
-   "pnl_pct": 7.94,
+   "mark": 26.32,
+   "pnl_pct": 7.99,
    "opened": "2026-08-27"
   },
   {
@@ -612,8 +612,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 457.84,
-   "mark": 424.3,
-   "pnl_pct": 7.33,
+   "mark": 423.02,
+   "pnl_pct": 7.6,
    "opened": "2026-12-02"
   }
  ],
@@ -646,6 +646,15 @@
    "opened": "2026-12-08"
   },
   {
+   "asset": "RYAM",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 5.31,
+   "mark": 5.05,
+   "pnl_pct": -4.8,
+   "opened": "2026-12-07"
+  },
+  {
    "asset": "FXA",
    "lane": "Macro ETFs",
    "side": "long",
@@ -653,15 +662,6 @@
    "mark": 65.16,
    "pnl_pct": -4.8,
    "opened": "2026-11-09"
-  },
-  {
-   "asset": "ESRT",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 5.39,
-   "mark": 5.13,
-   "pnl_pct": -4.73,
-   "opened": "2026-11-16"
   }
  ],
  "book": {
