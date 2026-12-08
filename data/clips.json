@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T19:17:35Z",
- "total_verified": 690,
+ "generated_at": "2026-12-08T20:17:33Z",
+ "total_verified": 691,
  "by_platform": {
+  "instagram": 181,
   "tiktok": 253,
-  "instagram": 180,
   "youtube": 109,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgstj0jv5wt/",
+   "ts": "2026-12-08T19:41:52.046149+00:00",
+   "caption": "One long video, 25 posts? Stop cutting clips by hand and start turning your long video into shorts, blogs, carousels and more with 25 repurposing prompts from Mac Steel. Saves hour"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716989350965300511",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/Dgc8ISURXf4/",
    "ts": "2026-12-02T17:40:45.656300+00:00",
    "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7714536794968083742",
-   "ts": "2026-12-02T03:03:31.495357+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
   }
  ]
 }
