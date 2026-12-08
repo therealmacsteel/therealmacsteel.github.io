@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-08T14:17:50Z",
+ "generated_at": "2026-12-08T15:17:41Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
- "closed_total": 563,
+ "closed_total": 564,
  "excluded_unmarkable": 148,
  "win_rate": 0.298,
- "avg_trade_pct": -2.22,
+ "avg_trade_pct": -2.23,
  "open_total": 168,
- "open_avg_pct": 0.72,
+ "open_avg_pct": 0.69,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -20,11 +20,11 @@
   },
   {
    "lane": "Shorts (simulated)",
-   "closed": 157,
-   "win_rate": 0.484,
+   "closed": 158,
+   "win_rate": 0.481,
    "avg_win_pct": 12.33,
-   "avg_loss_pct": -6.35,
-   "avg_trade_pct": 2.7
+   "avg_loss_pct": -6.33,
+   "avg_trade_pct": 2.64
   },
   {
    "lane": "Macro ETFs",
@@ -52,6 +52,17 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "META",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 630.62,
+   "exit": 663.75,
+   "pnl_pct": -5.25,
+   "opened": "2026-12-03",
+   "closed": "2026-12-08",
+   "exit_reason": "stop"
+  },
   {
    "asset": "IWM",
    "lane": "Options (simulated)",
@@ -315,20 +326,13 @@
    "opened": "2026-11-30",
    "closed": "2026-12-03",
    "exit_reason": "target"
-  },
-  {
-   "asset": "AMD",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 459.69,
-   "exit": 489.81,
-   "pnl_pct": -6.55,
-   "opened": "2026-12-01",
-   "closed": "2026-12-03",
-   "exit_reason": "stop"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "META",
+   "pnl_pct": -5.25
+  },
   {
    "asset": "IWM",
    "pnl_pct": -49.27
@@ -564,10 +568,6 @@
   {
    "asset": "COPX",
    "pnl_pct": 10.42
-  },
-  {
-   "asset": "XME",
-   "pnl_pct": -5.13
   }
  ],
  "best_open": [
@@ -581,6 +581,15 @@
    "opened": "2026-08-27"
   },
   {
+   "asset": "DBA",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 28.61,
+   "mark": 26.33,
+   "pnl_pct": 7.95,
+   "opened": "2026-08-27"
+  },
+  {
    "asset": "SLV",
    "lane": "Options (simulated)",
    "side": "long",
@@ -590,31 +599,22 @@
    "opened": "2026-12-07"
   },
   {
-   "asset": "DBA",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 28.61,
-   "mark": 26.45,
-   "pnl_pct": 7.55,
-   "opened": "2026-08-27"
+   "asset": "MSCI",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 619.03,
+   "mark": 665.15,
+   "pnl_pct": 7.45,
+   "opened": "2026-11-23"
   },
   {
    "asset": "SMH",
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 457.84,
-   "mark": 423.92,
-   "pnl_pct": 7.41,
+   "mark": 423.94,
+   "pnl_pct": 7.4,
    "opened": "2026-12-02"
-  },
-  {
-   "asset": "XLP",
-   "lane": "Macro ETFs",
-   "side": "long",
-   "entry": 86.5,
-   "mark": 92.42,
-   "pnl_pct": 6.84,
-   "opened": "2026-08-25"
   }
  ],
  "worst_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1446.6,
-   "pnl_pct": -39.58,
+   "mark": 1446.1,
+   "pnl_pct": -39.6,
    "opened": "2026-09-02"
   },
   {
@@ -632,18 +632,18 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 47673.6,
-   "pnl_pct": -38.02,
+   "mark": 47386.82,
+   "pnl_pct": -38.39,
    "opened": "2026-09-02"
   },
   {
-   "asset": "ACN",
-   "lane": "Congress disclosures",
+   "asset": "IWM",
+   "lane": "Options (simulated)",
    "side": "long",
-   "entry": 260.52,
-   "mark": 248.01,
-   "pnl_pct": -4.8,
-   "opened": "2026-12-04"
+   "entry": 4.26,
+   "mark": 3.88,
+   "pnl_pct": -8.8,
+   "opened": "2026-12-08"
   },
   {
    "asset": "FXA",
@@ -668,14 +668,14 @@
   "mode": "PAPER",
   "inception": "2026-09-25",
   "capital": 69769.61,
-  "nav": 61280.83,
-  "book_pct": -12.17,
-  "spy_pct": -6.03,
-  "days": 52,
+  "nav": 61164.22,
+  "book_pct": -12.33,
+  "spy_pct": -5.89,
+  "days": 53,
   "positions": [
    {
     "symbol": "BIL",
-    "qty": 337.0
+    "qty": 336.0
    },
    {
     "symbol": "DBC",
@@ -695,7 +695,7 @@
    },
    {
     "symbol": "UUP",
-    "qty": 258.0
+    "qty": 256.0
    },
    {
     "symbol": "VNQ",
@@ -716,7 +716,7 @@
    "spy_at_start": 715.78
   },
   "risk": "daily loss -4%: no increases; drawdown -15%: halve; -25%: flat + halt",
-  "shadow_costs": 400.16,
+  "shadow_costs": 400.32,
   "curve": [
    {
     "date": "2026-09-25",
@@ -1029,9 +1029,29 @@
     "nav": 61280.83,
     "book_pct": -12.17,
     "spy_pct": -6.03
+   },
+   {
+    "date": "2026-12-08",
+    "nav": 61164.22,
+    "book_pct": -12.33,
+    "spy_pct": -5.89
    }
   ],
   "fills": [
+   {
+    "date": "2026-12-08",
+    "symbol": "UUP",
+    "side": "sell",
+    "qty": 2.0,
+    "price": 29.95
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "BIL",
+    "side": "sell",
+    "qty": 1.0,
+    "price": 91.45
+   },
    {
     "date": "2026-12-07",
     "symbol": "BIL",
@@ -1192,20 +1212,6 @@
     "side": "sell",
     "qty": 1.0,
     "price": 94.49
-   },
-   {
-    "date": "2026-11-25",
-    "symbol": "UUP",
-    "side": "sell",
-    "qty": 2.0,
-    "price": 29.67
-   },
-   {
-    "date": "2026-11-25",
-    "symbol": "BIL",
-    "side": "sell",
-    "qty": 2.0,
-    "price": 91.63
    }
   ],
   "backtest": "Both pre-registered backtests FAILED the bar vs SPY (CAGR 9.32% / 14.08% vs 11.20%; Sharpe 0.58 / 0.61). The book runs to measure, not to claim."
