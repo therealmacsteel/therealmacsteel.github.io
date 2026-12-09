@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T02:17:31Z",
- "total_verified": 693,
+ "generated_at": "2026-12-09T03:17:31Z",
+ "total_verified": 694,
  "by_platform": {
-  "tiktok": 255,
+  "tiktok": 256,
   "instagram": 181,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7717134719061609742",
+   "ts": "2026-12-09T03:04:47.074907+00:00",
+   "caption": "You using prompt packs that just dump text? Mac Steel's Agent Prompt Pack ships 25 prompts, each with when to use it, expected output, failure mode, and fix. Real failures only, li"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717087921043492126",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714861298810391838",
    "ts": "2026-12-03T00:03:39.262614+00:00",
    "caption": "Track your 100% completion for Basketball Hoops. Use these interactive checklists to sync your progress with the game."
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7714840172143119646",
-   "ts": "2026-12-02T22:41:32.025389+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOU"
   }
  ]
 }
