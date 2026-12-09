@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:17:40Z",
+ "generated_at": "2026-12-09T17:17:41Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
@@ -8,7 +8,7 @@
  "win_rate": 0.297,
  "avg_trade_pct": -2.23,
  "open_total": 162,
- "open_avg_pct": 1.16,
+ "open_avg_pct": 1.06,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -590,13 +590,13 @@
    "opened": "2026-12-09"
   },
   {
-   "asset": "IOT",
+   "asset": "TBBK",
    "lane": "Equity factor model",
    "side": "long",
-   "entry": 39.64,
-   "mark": 43.05,
-   "pnl_pct": 8.59,
-   "opened": "2026-11-30"
+   "entry": 45.01,
+   "mark": 49.39,
+   "pnl_pct": 9.73,
+   "opened": "2026-11-23"
   },
   {
    "asset": "FXA",
@@ -608,13 +608,13 @@
    "opened": "2026-08-27"
   },
   {
-   "asset": "MSCI",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 619.03,
-   "mark": 668.51,
-   "pnl_pct": 7.99,
-   "opened": "2026-11-23"
+   "asset": "DBA",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 28.61,
+   "mark": 26.43,
+   "pnl_pct": 7.59,
+   "opened": "2026-08-27"
   }
  ],
  "worst_open": [
@@ -646,21 +646,21 @@
    "opened": "2026-12-08"
   },
   {
+   "asset": "ACN",
+   "lane": "Congress disclosures",
+   "side": "long",
+   "entry": 260.52,
+   "mark": 247.85,
+   "pnl_pct": -4.86,
+   "opened": "2026-12-04"
+  },
+  {
    "asset": "FXA",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 68.44,
    "mark": 65.16,
    "pnl_pct": -4.8,
-   "opened": "2026-11-09"
-  },
-  {
-   "asset": "WEAT",
-   "lane": "Macro ETFs",
-   "side": "long",
-   "entry": 21.62,
-   "mark": 20.71,
-   "pnl_pct": -4.23,
    "opened": "2026-11-09"
   }
  ],
