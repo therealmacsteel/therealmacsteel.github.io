@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-09T13:17:34Z",
+ "generated_at": "2026-12-09T14:17:37Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "risk_off",
  "closed_total": 568,
- "excluded_unmarkable": 151,
+ "excluded_unmarkable": 153,
  "win_rate": 0.296,
  "avg_trade_pct": -2.26,
- "open_total": 162,
- "open_avg_pct": 0.74,
+ "open_total": 163,
+ "open_avg_pct": 0.75,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -608,13 +608,13 @@
    "opened": "2026-08-27"
   },
   {
-   "asset": "SMH",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 457.84,
-   "mark": 423.02,
-   "pnl_pct": 7.6,
-   "opened": "2026-12-02"
+   "asset": "MSCI",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 619.03,
+   "mark": 665.19,
+   "pnl_pct": 7.46,
+   "opened": "2026-11-23"
   }
  ],
  "worst_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1438.86,
-   "pnl_pct": -39.9,
+   "mark": 1476.53,
+   "pnl_pct": -38.33,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 48388.62,
-   "pnl_pct": -37.09,
+   "mark": 49688.44,
+   "pnl_pct": -35.4,
    "opened": "2026-09-02"
   },
   {
@@ -642,7 +642,7 @@
    "side": "long",
    "entry": 4.26,
    "mark": 3.67,
-   "pnl_pct": -13.73,
+   "pnl_pct": -13.97,
    "opened": "2026-12-08"
   },
   {
