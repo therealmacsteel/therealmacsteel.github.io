@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-09T21:17:38Z",
+ "generated_at": "2026-12-09T22:17:37Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
- "regime": "risk_off",
- "closed_total": 572,
+ "regime": "mixed_or_choppy",
+ "closed_total": 573,
  "excluded_unmarkable": 153,
  "win_rate": 0.297,
  "avg_trade_pct": -2.23,
- "open_total": 159,
- "open_avg_pct": 1.14,
+ "open_total": 161,
+ "open_avg_pct": 1.16,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -20,11 +20,11 @@
   },
   {
    "lane": "Shorts (simulated)",
-   "closed": 158,
-   "win_rate": 0.481,
+   "closed": 159,
+   "win_rate": 0.478,
    "avg_win_pct": 12.33,
-   "avg_loss_pct": -6.33,
-   "avg_trade_pct": 2.64
+   "avg_loss_pct": -6.32,
+   "avg_trade_pct": 2.6
   },
   {
    "lane": "Macro ETFs",
@@ -52,6 +52,17 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "AVGO",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 305.53,
+   "exit": 321.6,
+   "pnl_pct": -5.26,
+   "opened": "2026-12-07",
+   "closed": "2026-12-09",
+   "exit_reason": "stop"
+  },
   {
    "asset": "ADTN",
    "lane": "Equity factor model",
@@ -315,20 +326,13 @@
    "opened": "2026-12-04",
    "closed": "2026-12-04",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "APP",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 406.63,
-   "exit": 384.19,
-   "pnl_pct": -5.52,
-   "opened": "2026-11-30",
-   "closed": "2026-12-04",
-   "exit_reason": "stop"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "AVGO",
+   "pnl_pct": -5.26
+  },
   {
    "asset": "ADTN",
    "pnl_pct": 10.14
@@ -564,10 +568,6 @@
   {
    "asset": "SNAP",
    "pnl_pct": 12.32
-  },
-  {
-   "asset": "AVGO",
-   "pnl_pct": -5.16
   }
  ],
  "best_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1490.2,
-   "pnl_pct": -37.76,
+   "mark": 1506.48,
+   "pnl_pct": -37.08,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 49813.69,
-   "pnl_pct": -35.23,
+   "mark": 50166.61,
+   "pnl_pct": -34.77,
    "opened": "2026-09-02"
   },
   {
@@ -646,15 +646,6 @@
    "opened": "2026-12-08"
   },
   {
-   "asset": "GLD",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 336.51,
-   "mark": 352.75,
-   "pnl_pct": -4.83,
-   "opened": "2026-11-19"
-  },
-  {
    "asset": "WEAT",
    "lane": "Macro ETFs",
    "side": "long",
@@ -662,6 +653,15 @@
    "mark": 20.6,
    "pnl_pct": -4.74,
    "opened": "2026-11-09"
+  },
+  {
+   "asset": "SLV",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 40.61,
+   "mark": 42.53,
+   "pnl_pct": -4.73,
+   "opened": "2026-12-07"
   }
  ],
  "book": {
