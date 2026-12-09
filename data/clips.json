@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T17:17:35Z",
- "total_verified": 694,
+ "generated_at": "2026-12-09T18:17:35Z",
+ "total_verified": 695,
  "by_platform": {
-  "tiktok": 256,
+  "tiktok": 257,
   "instagram": 181,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7717360597922368799",
+   "ts": "2026-12-09T17:42:03.515477+00:00",
+   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717134719061609742",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714908189782723871",
    "ts": "2026-12-03T03:04:47.628029+00:00",
    "caption": "Stop pasting 25 prompts that leave you guessing Most packs hand you text and wish you luck. You get zero context on when to use each one, what success looks like, or where it break"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7714861298810391838",
-   "ts": "2026-12-03T00:03:39.262614+00:00",
-   "caption": "Track your 100% completion for Basketball Hoops. Use these interactive checklists to sync your progress with the game."
   }
  ]
 }
