@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T23:17:33Z",
- "total_verified": 692,
+ "generated_at": "2026-12-09T00:17:32Z",
+ "total_verified": 693,
  "by_platform": {
-  "tiktok": 254,
+  "tiktok": 255,
   "instagram": 181,
   "youtube": 109,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7717087921043492126",
+   "ts": "2026-12-09T00:03:43.511450+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717066723572157710",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7714840172143119646",
    "ts": "2026-12-02T22:41:32.025389+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOU"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7714762857879031070",
-   "ts": "2026-12-02T17:41:40.178353+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Predictive Maintenance for Equipment and Infrastructure \u2192 Autonomous Agent Continuous Learning for Adaptatio"
   }
  ]
 }
