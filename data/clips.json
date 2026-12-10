@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T17:17:33Z",
- "total_verified": 697,
+ "generated_at": "2026-12-10T18:17:30Z",
+ "total_verified": 698,
  "by_platform": {
-  "tiktok": 258,
+  "tiktok": 259,
   "youtube": 110,
   "instagram": 181,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7717731620094020894",
+   "ts": "2026-12-10T17:41:47.718051+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717505307320028430",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715211277831834893",
    "ts": "2026-12-03T22:41:30.884592+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Integrating Multi-Step Workflows for Complex Processes \u2192 Designing a Fault-Tolerant System for Error Recovery \u2192 Implementing "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7715134016579472670",
-   "ts": "2026-12-03T17:41:42.028541+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
   }
  ]
 }
