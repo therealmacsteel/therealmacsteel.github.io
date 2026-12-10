@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-10T18:17:36Z",
+ "generated_at": "2026-12-10T19:17:41Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
- "closed_total": 577,
+ "closed_total": 580,
  "excluded_unmarkable": 159,
- "win_rate": 0.296,
- "avg_trade_pct": -2.23,
- "open_total": 155,
- "open_avg_pct": 0.76,
+ "win_rate": 0.297,
+ "avg_trade_pct": -2.22,
+ "open_total": 153,
+ "open_avg_pct": 0.52,
  "lanes": [
   {
    "lane": "Equity factor model",
-   "closed": 172,
-   "win_rate": 0.233,
+   "closed": 173,
+   "win_rate": 0.231,
    "avg_win_pct": 13.22,
-   "avg_loss_pct": -7.57,
-   "avg_trade_pct": -2.73
+   "avg_loss_pct": -7.56,
+   "avg_trade_pct": -2.75
   },
   {
    "lane": "Shorts (simulated)",
-   "closed": 160,
-   "win_rate": 0.475,
-   "avg_win_pct": 12.33,
+   "closed": 161,
+   "win_rate": 0.478,
+   "avg_win_pct": 12.3,
    "avg_loss_pct": -6.32,
-   "avg_trade_pct": 2.54
+   "avg_trade_pct": 2.59
   },
   {
    "lane": "Macro ETFs",
@@ -36,11 +36,11 @@
   },
   {
    "lane": "Congress disclosures",
-   "closed": 76,
-   "win_rate": 0.316,
+   "closed": 77,
+   "win_rate": 0.312,
    "avg_win_pct": 11.96,
-   "avg_loss_pct": -7.0,
-   "avg_trade_pct": -1.01
+   "avg_loss_pct": -6.97,
+   "avg_trade_pct": -1.07
   },
   {
    "lane": "Options (simulated)",
@@ -52,6 +52,39 @@
   }
  ],
  "recent_closed": [
+  {
+   "asset": "LTH",
+   "lane": "Congress disclosures",
+   "side": "long",
+   "entry": 46.96,
+   "exit": 44.58,
+   "pnl_pct": -5.07,
+   "opened": "2026-11-09",
+   "closed": "2026-12-10",
+   "exit_reason": "stop"
+  },
+  {
+   "asset": "RYAM",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 5.31,
+   "exit": 5.0,
+   "pnl_pct": -5.84,
+   "opened": "2026-12-07",
+   "closed": "2026-12-10",
+   "exit_reason": "stop"
+  },
+  {
+   "asset": "NVDA",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 139.75,
+   "exit": 125.57,
+   "pnl_pct": 10.15,
+   "opened": "2026-12-04",
+   "closed": "2026-12-10",
+   "exit_reason": "target"
+  },
   {
    "asset": "SIBN",
    "lane": "Equity factor model",
@@ -293,42 +326,21 @@
    "opened": "2026-12-04",
    "closed": "2026-12-07",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "AVGO",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 342.83,
-   "exit": 305.53,
-   "pnl_pct": 10.88,
-   "opened": "2026-12-01",
-   "closed": "2026-12-07",
-   "exit_reason": "target"
-  },
-  {
-   "asset": "AMD",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 489.81,
-   "exit": 425.71,
-   "pnl_pct": 13.09,
-   "opened": "2026-12-03",
-   "closed": "2026-12-07",
-   "exit_reason": "target"
-  },
-  {
-   "asset": "TSM",
-   "lane": "Congress disclosures",
-   "side": "long",
-   "entry": 365.65,
-   "exit": 345.3,
-   "pnl_pct": -5.57,
-   "opened": "2026-11-30",
-   "closed": "2026-12-07",
-   "exit_reason": "stop"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "LTH",
+   "pnl_pct": -5.07
+  },
+  {
+   "asset": "RYAM",
+   "pnl_pct": -5.84
+  },
+  {
+   "asset": "NVDA",
+   "pnl_pct": 10.15
+  },
   {
    "asset": "SIBN",
    "pnl_pct": -5.04
@@ -556,38 +568,35 @@
   {
    "asset": "IRWD",
    "pnl_pct": 11.76
-  },
-  {
-   "asset": "SLV",
-   "pnl_pct": -5.03
-  },
-  {
-   "asset": "OKTA",
-   "pnl_pct": -6.57
-  },
-  {
-   "asset": "RYAM",
-   "pnl_pct": -6.8
   }
  ],
  "best_open": [
-  {
-   "asset": "NVDA",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 139.75,
-   "mark": 126.94,
-   "pnl_pct": 9.17,
-   "opened": "2026-12-04"
-  },
   {
    "asset": "ASML",
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 1386.02,
-   "mark": 1272.3,
-   "pnl_pct": 8.2,
+   "mark": 1256.18,
+   "pnl_pct": 9.37,
    "opened": "2026-11-23"
+  },
+  {
+   "asset": "SMH",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 457.84,
+   "mark": 416.81,
+   "pnl_pct": 8.96,
+   "opened": "2026-12-02"
+  },
+  {
+   "asset": "DBA",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 28.61,
+   "mark": 26.27,
+   "pnl_pct": 8.16,
+   "opened": "2026-08-27"
   },
   {
    "asset": "FXA",
@@ -599,22 +608,13 @@
    "opened": "2026-08-27"
   },
   {
-   "asset": "DBA",
+   "asset": "MSFT",
    "lane": "Shorts (simulated)",
    "side": "short",
-   "entry": 28.61,
-   "mark": 26.32,
-   "pnl_pct": 7.97,
-   "opened": "2026-08-27"
-  },
-  {
-   "asset": "SMH",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 457.84,
-   "mark": 421.48,
-   "pnl_pct": 7.94,
-   "opened": "2026-12-02"
+   "entry": 479.84,
+   "mark": 442.6,
+   "pnl_pct": 7.76,
+   "opened": "2026-11-25"
   }
  ],
  "worst_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1470.45,
-   "pnl_pct": -38.58,
+   "mark": 1461.16,
+   "pnl_pct": -38.97,
    "opened": "2026-09-02"
   },
   {
@@ -632,8 +632,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 48157.06,
-   "pnl_pct": -37.39,
+   "mark": 47367.78,
+   "pnl_pct": -38.41,
    "opened": "2026-09-02"
   },
   {
@@ -641,26 +641,26 @@
    "lane": "Options (simulated)",
    "side": "long",
    "entry": 4.37,
-   "mark": 4.07,
-   "pnl_pct": -6.76,
+   "mark": 2.96,
+   "pnl_pct": -32.19,
    "opened": "2026-12-10"
   },
   {
-   "asset": "LTH",
-   "lane": "Congress disclosures",
+   "asset": "FXA",
+   "lane": "Macro ETFs",
    "side": "long",
-   "entry": 46.96,
-   "mark": 44.71,
-   "pnl_pct": -4.79,
+   "entry": 68.44,
+   "mark": 65.36,
+   "pnl_pct": -4.5,
    "opened": "2026-11-09"
   },
   {
-   "asset": "SNAP",
+   "asset": "BURL",
    "lane": "Equity factor model",
    "side": "long",
-   "entry": 5.4,
-   "mark": 5.15,
-   "pnl_pct": -4.63,
+   "entry": 223.0,
+   "mark": 213.75,
+   "pnl_pct": -4.15,
    "opened": "2026-12-07"
   }
  ],
