@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T19:17:41Z",
+ "generated_at": "2026-12-10T20:17:41Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
  "closed_total": 580,
- "excluded_unmarkable": 159,
+ "excluded_unmarkable": 160,
  "win_rate": 0.297,
  "avg_trade_pct": -2.22,
- "open_total": 153,
- "open_avg_pct": 0.52,
+ "open_total": 152,
+ "open_avg_pct": 0.5,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -576,8 +576,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 1386.02,
-   "mark": 1256.18,
-   "pnl_pct": 9.37,
+   "mark": 1259.0,
+   "pnl_pct": 9.16,
    "opened": "2026-11-23"
   },
   {
@@ -585,8 +585,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 457.84,
-   "mark": 416.81,
-   "pnl_pct": 8.96,
+   "mark": 417.8,
+   "pnl_pct": 8.75,
    "opened": "2026-12-02"
   },
   {
@@ -595,7 +595,7 @@
    "side": "short",
    "entry": 28.61,
    "mark": 26.27,
-   "pnl_pct": 8.16,
+   "pnl_pct": 8.18,
    "opened": "2026-08-27"
   },
   {
@@ -612,8 +612,8 @@
    "lane": "Shorts (simulated)",
    "side": "short",
    "entry": 479.84,
-   "mark": 442.6,
-   "pnl_pct": 7.76,
+   "mark": 441.94,
+   "pnl_pct": 7.9,
    "opened": "2026-11-25"
   }
  ],
@@ -646,6 +646,15 @@
    "opened": "2026-12-10"
   },
   {
+   "asset": "WEAT",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 21.62,
+   "mark": 20.61,
+   "pnl_pct": -4.67,
+   "opened": "2026-11-09"
+  },
+  {
    "asset": "FXA",
    "lane": "Macro ETFs",
    "side": "long",
@@ -653,15 +662,6 @@
    "mark": 65.36,
    "pnl_pct": -4.5,
    "opened": "2026-11-09"
-  },
-  {
-   "asset": "BURL",
-   "lane": "Equity factor model",
-   "side": "long",
-   "entry": 223.0,
-   "mark": 213.75,
-   "pnl_pct": -4.15,
-   "opened": "2026-12-07"
   }
  ],
  "book": {
