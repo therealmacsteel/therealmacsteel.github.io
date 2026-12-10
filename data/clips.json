@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T22:17:35Z",
- "total_verified": 698,
+ "generated_at": "2026-12-10T23:17:35Z",
+ "total_verified": 699,
  "by_platform": {
+  "youtube": 111,
   "tiktok": 259,
-  "youtube": 110,
   "instagram": 181,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/4CLcWu_IXtE",
+   "ts": "2026-12-10T22:18:57.604143+00:00",
+   "caption": "Tired of prompt packs that drop text and say good luck? You get 25 prompts, each with when to use it, expected output, failure mode, and fix. No guessing. Real failure modes includ"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717731620094020894",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715232487894535454",
    "ts": "2026-12-04T00:03:10.272304+00:00",
    "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7715211277831834893",
-   "ts": "2026-12-03T22:41:30.884592+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Integrating Multi-Step Workflows for Complex Processes \u2192 Designing a Fault-Tolerant System for Error Recovery \u2192 Implementing "
   }
  ]
 }
