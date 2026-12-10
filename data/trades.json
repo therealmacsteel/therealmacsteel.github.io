@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T13:17:39Z",
+ "generated_at": "2026-12-10T14:17:38Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
  "closed_total": 573,
- "excluded_unmarkable": 153,
+ "excluded_unmarkable": 156,
  "win_rate": 0.297,
  "avg_trade_pct": -2.23,
- "open_total": 161,
- "open_avg_pct": 1.13,
+ "open_total": 160,
+ "open_avg_pct": 0.92,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -573,24 +573,6 @@
  "best_open": [
   {
    "asset": "SLV",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 1.95,
-   "mark": 2.41,
-   "pnl_pct": 23.59,
-   "opened": "2026-12-09"
-  },
-  {
-   "asset": "SLV",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 2.45,
-   "mark": 3.0,
-   "pnl_pct": 22.65,
-   "opened": "2026-12-09"
-  },
-  {
-   "asset": "SLV",
    "lane": "Macro ETFs",
    "side": "long",
    "entry": 38.88,
@@ -615,6 +597,24 @@
    "mark": 12.67,
    "pnl_pct": 7.97,
    "opened": "2026-11-20"
+  },
+  {
+   "asset": "DBA",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 28.61,
+   "mark": 26.34,
+   "pnl_pct": 7.92,
+   "opened": "2026-08-27"
+  },
+  {
+   "asset": "UNG",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 9.96,
+   "mark": 10.71,
+   "pnl_pct": 7.48,
+   "opened": "2026-12-01"
   }
  ],
  "worst_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1461.56,
-   "pnl_pct": -38.95,
+   "mark": 1470.0,
+   "pnl_pct": -38.6,
    "opened": "2026-09-02"
   },
   {
@@ -632,18 +632,9 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 47778.68,
-   "pnl_pct": -37.88,
+   "mark": 48043.67,
+   "pnl_pct": -37.53,
    "opened": "2026-09-02"
-  },
-  {
-   "asset": "IWM",
-   "lane": "Options (simulated)",
-   "side": "long",
-   "entry": 4.26,
-   "mark": 4.04,
-   "pnl_pct": -5.16,
-   "opened": "2026-12-08"
   },
   {
    "asset": "WEAT",
@@ -662,6 +653,15 @@
    "mark": 42.53,
    "pnl_pct": -4.73,
    "opened": "2026-12-07"
+  },
+  {
+   "asset": "FXA",
+   "lane": "Macro ETFs",
+   "side": "long",
+   "entry": 68.44,
+   "mark": 65.36,
+   "pnl_pct": -4.5,
+   "opened": "2026-11-09"
   }
  ],
  "book": {
