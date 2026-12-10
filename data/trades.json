@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T21:17:43Z",
+ "generated_at": "2026-12-10T22:17:41Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
- "regime": "mixed_or_choppy",
- "closed_total": 581,
+ "regime": "risk_off",
+ "closed_total": 582,
  "excluded_unmarkable": 160,
- "win_rate": 0.298,
- "avg_trade_pct": -2.2,
+ "win_rate": 0.297,
+ "avg_trade_pct": -2.26,
  "open_total": 153,
- "open_avg_pct": 0.39,
+ "open_avg_pct": 0.53,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -44,14 +44,25 @@
   },
   {
    "lane": "Options (simulated)",
-   "closed": 24,
-   "win_rate": 0.25,
+   "closed": 25,
+   "win_rate": 0.24,
    "avg_win_pct": 57.81,
-   "avg_loss_pct": -50.81,
-   "avg_trade_pct": -23.66
+   "avg_loss_pct": -50.35,
+   "avg_trade_pct": -24.4
   }
  ],
  "recent_closed": [
+  {
+   "asset": "IWM",
+   "lane": "Options (simulated)",
+   "side": "long",
+   "entry": 4.37,
+   "exit": 2.52,
+   "pnl_pct": -42.15,
+   "opened": "2026-12-10",
+   "closed": "2026-12-10",
+   "exit_reason": "stop"
+  },
   {
    "asset": "ASML",
    "lane": "Shorts (simulated)",
@@ -315,20 +326,13 @@
    "opened": "2026-11-30",
    "closed": "2026-12-07",
    "exit_reason": "stop"
-  },
-  {
-   "asset": "TSLA",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 411.0,
-   "exit": 362.69,
-   "pnl_pct": 11.75,
-   "opened": "2026-12-04",
-   "closed": "2026-12-07",
-   "exit_reason": "target"
   }
  ],
  "recent_chart": [
+  {
+   "asset": "IWM",
+   "pnl_pct": -42.15
+  },
   {
    "asset": "ASML",
    "pnl_pct": 10.01
@@ -564,10 +568,6 @@
   {
    "asset": "MU",
    "pnl_pct": 10.23
-  },
-  {
-   "asset": "EFA",
-   "pnl_pct": -5.25
   }
  ],
  "best_open": [
@@ -623,8 +623,8 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 2394.18,
-   "mark": 1461.16,
-   "pnl_pct": -38.97,
+   "mark": 1458.6,
+   "pnl_pct": -39.08,
    "opened": "2026-09-02"
   },
   {
@@ -632,17 +632,17 @@
    "lane": "Crypto",
    "side": "long",
    "entry": 76912.71,
-   "mark": 47367.78,
-   "pnl_pct": -38.41,
+   "mark": 47221.92,
+   "pnl_pct": -38.6,
    "opened": "2026-09-02"
   },
   {
-   "asset": "IWM",
+   "asset": "AAPL",
    "lane": "Options (simulated)",
    "side": "long",
-   "entry": 4.37,
-   "mark": 2.96,
-   "pnl_pct": -32.19,
+   "entry": 3.52,
+   "mark": 3.16,
+   "pnl_pct": -10.35,
    "opened": "2026-12-10"
   },
   {
