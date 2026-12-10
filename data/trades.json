@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T16:17:45Z",
+ "generated_at": "2026-12-10T17:17:39Z",
  "mode": "PAPER",
  "disclaimer": "Paper trading only - no real money. The strategy book sends orders to a paper endpoint; the other strategies are simulated. Not investment advice. Losses are published as they happen.",
  "regime": "mixed_or_choppy",
  "closed_total": 577,
- "excluded_unmarkable": 158,
+ "excluded_unmarkable": 159,
  "win_rate": 0.296,
  "avg_trade_pct": -2.23,
- "open_total": 156,
- "open_avg_pct": 0.78,
+ "open_total": 155,
+ "open_avg_pct": 0.76,
  "lanes": [
   {
    "lane": "Equity factor model",
@@ -572,13 +572,22 @@
  ],
  "best_open": [
   {
-   "asset": "DBA",
+   "asset": "NVDA",
    "lane": "Shorts (simulated)",
    "side": "short",
-   "entry": 28.61,
-   "mark": 26.29,
-   "pnl_pct": 8.09,
-   "opened": "2026-08-27"
+   "entry": 139.75,
+   "mark": 126.94,
+   "pnl_pct": 9.17,
+   "opened": "2026-12-04"
+  },
+  {
+   "asset": "ASML",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 1386.02,
+   "mark": 1272.3,
+   "pnl_pct": 8.2,
+   "opened": "2026-11-23"
   },
   {
    "asset": "FXA",
@@ -590,31 +599,22 @@
    "opened": "2026-08-27"
   },
   {
-   "asset": "SPCX",
-   "lane": "Congress disclosures",
-   "side": "long",
-   "entry": 131.79,
-   "mark": 141.91,
-   "pnl_pct": 7.68,
-   "opened": "2026-12-04"
-  },
-  {
-   "asset": "NVDA",
+   "asset": "DBA",
    "lane": "Shorts (simulated)",
    "side": "short",
-   "entry": 139.75,
-   "mark": 130.05,
-   "pnl_pct": 6.94,
-   "opened": "2026-12-04"
-  },
-  {
-   "asset": "FXF",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 109.4,
-   "mark": 102.01,
-   "pnl_pct": 6.76,
+   "entry": 28.61,
+   "mark": 26.32,
+   "pnl_pct": 7.97,
    "opened": "2026-08-27"
+  },
+  {
+   "asset": "SMH",
+   "lane": "Shorts (simulated)",
+   "side": "short",
+   "entry": 457.84,
+   "mark": 421.48,
+   "pnl_pct": 7.94,
+   "opened": "2026-12-02"
   }
  ],
  "worst_open": [
@@ -650,18 +650,18 @@
    "lane": "Congress disclosures",
    "side": "long",
    "entry": 46.96,
-   "mark": 44.62,
-   "pnl_pct": -4.97,
+   "mark": 44.71,
+   "pnl_pct": -4.79,
    "opened": "2026-11-09"
   },
   {
-   "asset": "AVGO",
-   "lane": "Shorts (simulated)",
-   "side": "short",
-   "entry": 321.6,
-   "mark": 337.04,
-   "pnl_pct": -4.8,
-   "opened": "2026-12-09"
+   "asset": "SNAP",
+   "lane": "Equity factor model",
+   "side": "long",
+   "entry": 5.4,
+   "mark": 5.15,
+   "pnl_pct": -4.63,
+   "opened": "2026-12-07"
   }
  ],
  "book": {
