@@ -1,16 +1,22 @@
 {
- "generated_at": "2026-12-11T15:17:31Z",
- "total_verified": 701,
+ "generated_at": "2026-12-11T16:17:31Z",
+ "total_verified": 702,
  "by_platform": {
+  "instagram": 182,
   "tiktok": 261,
   "youtube": 111,
-  "instagram": 181,
   "facebook": 39,
   "x": 91,
   "podcast": 12,
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg0HclpxE0-/",
+   "ts": "2026-12-11T16:14:08.474512+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717877010185506062",
