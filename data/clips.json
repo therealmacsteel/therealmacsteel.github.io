@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T23:17:35Z",
- "total_verified": 699,
+ "generated_at": "2026-12-11T00:17:31Z",
+ "total_verified": 700,
  "by_platform": {
+  "tiktok": 260,
   "youtube": 111,
-  "tiktok": 259,
   "instagram": 181,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7717830578107665694",
+   "ts": "2026-12-11T00:05:24.126449+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "youtube",
    "url": "https://www.youtube.com/shorts/4CLcWu_IXtE",
@@ -219,12 +225,6 @@
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7715278978877017374",
    "ts": "2026-12-04T03:03:38.139663+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7715232487894535454",
-   "ts": "2026-12-04T00:03:10.272304+00:00",
    "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
   }
  ]
