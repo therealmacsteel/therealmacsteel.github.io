@@ -2,7 +2,7 @@
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Steel Pod — Mac Steel</title>
-    <description>Steel Pod: short audio briefings from Mac Steel on what shipped, what sold and the paper-trading book, losses included.</description>
+    <description>Steel Pod: short audio briefings from Mac Steel on what shipped and what sold, misses included.</description>
     <link>https://therealmacsteel.github.io/podcast/</link>
     <language>en-us</language>
     <ns0:link href="https://therealmacsteel.github.io/podcast/feed.xml" rel="self" type="application/rss+xml" />
@@ -12,46 +12,6 @@
     <ns1:image href="https://therealmacsteel.github.io/assets/podcast-cover.jpg" />
     <ns1:category text="Technology" />
     <ns1:category text="Business" />
-    <item>
-      <title>Steel Trades Weekly: Book -5.12% vs SPY -3.31%</title>
-      <description>This week the Steel Trades paper book was -5.12% versus SPY at -3.31%. The SSO position sits at 495 shares, average cost $70.10, now $63.85, a loss of 8.92%. In the agents' shadow lane we closed 106 trades, 31 were winners, a win rate of 29.2%, and the average result per trade was -1.33%. The best shadow trade was NWL up 13.93% while the worst was IWM down 37.71%. Remember the risk rule: "after a 4% down day the book adds no new exposure". Every trade and every loss is on the Steel Trades page Paper account, not advice. Every trade: https://therealmacsteel.github.io/trades/</description>
-      <link>https://therealmacsteel.github.io/podcast/weekly-2026-11-06.html</link>
-      <guid isPermaLink="true">https://therealmacsteel.github.io/podcast/weekly-2026-11-06.html</guid>
-      <pubDate>Fri, 06 Nov 2026 22:52:48 +0000</pubDate>
-      <enclosure url="https://therealmacsteel.github.io/podcast/audio/weekly-2026-11-06.mp3" length="1028879" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Week 4: Book -2.15% vs SPY -1.50% – DBC Gains, EEM Losses</title>
-      <description>This week the Steel Trades paper book slipped -2.15% while SPY fell -1.50%. Let’s look at the standout position: DBC posted a gain of +4.51%, the best in the basket, while EEM suffered a loss of -7.76%, the worst. The ag</description>
-      <link>https://therealmacsteel.github.io/podcast/weekly-2026-10-23.html</link>
-      <guid isPermaLink="true">https://therealmacsteel.github.io/podcast/weekly-2026-10-23.html</guid>
-      <pubDate>Fri, 23 Oct 2026 20:44:33 +0000</pubDate>
-      <enclosure url="https://therealmacsteel.github.io/podcast/audio/weekly-2026-10-23.mp3" length="485664" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Week 2026-10-09 to 2026-10-16: Steel Trades -2.82% vs SPY -1.71%</title>
-      <description>This week the Steel Trades book returned -2.82% while SPY fell -1.71%. Since inception the book is down -2.29% after costs versus SPY -0.82%, a difference of -1.47 points. One notable position this week was SSO: 490 shar</description>
-      <link>https://therealmacsteel.github.io/podcast/weekly-2026-10-16.html</link>
-      <guid isPermaLink="true">https://therealmacsteel.github.io/podcast/weekly-2026-10-16.html</guid>
-      <pubDate>Fri, 16 Oct 2026 20:42:12 +0000</pubDate>
-      <enclosure url="https://therealmacsteel.github.io/podcast/audio/weekly-2026-10-16.mp3" length="493300" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Steel Trades Weekly: Book +1.19% vs SPY +1.02%</title>
-      <description>Welcome to the Steel Trades weekly recap. This week the paper book posted a +1.19% return compared with SPY’s +1.02%. Our standout position was SSO, up +2.85% over the period. In the agents’ shadow lane we logged 41 clos</description>
-      <link>https://therealmacsteel.github.io/podcast/weekly-2026-10-09.html</link>
-      <guid isPermaLink="true">https://therealmacsteel.github.io/podcast/weekly-2026-10-09.html</guid>
-      <pubDate>Fri, 09 Oct 2026 20:40:16 +0000</pubDate>
-      <enclosure url="https://therealmacsteel.github.io/podcast/audio/weekly-2026-10-09.mp3" length="391855" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Week of 2026-09-18 to 2026-09-25: Book +0.65% vs SPY +0.20%</title>
-      <description>Since the book started on 2026-09-25, the Steel Trades book is up +0.65% after costs, while SPY is up +0.20%, a difference of +0.45 points. One position to note: SSO, 496 shares, average cost $70.13, last $70.96, up +1.1</description>
-      <link>https://therealmacsteel.github.io/podcast/weekly-2026-09-25.html</link>
-      <guid isPermaLink="true">https://therealmacsteel.github.io/podcast/weekly-2026-09-25.html</guid>
-      <pubDate>Fri, 25 Sep 2026 20:06:37 +0000</pubDate>
-      <enclosure url="https://therealmacsteel.github.io/podcast/audio/weekly-2026-09-25.mp3" length="571476" type="audio/mpeg" />
-    </item>
     <item>
       <title>Day 54 — July 4, 2026</title>
       <description>Edit Welcome back. Day 54. Here's the headline. While most people are still asking AI to write emails, businesses are now deploying AI agents that…</description>

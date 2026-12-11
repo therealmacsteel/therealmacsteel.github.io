@@ -15,13 +15,12 @@ Store: https://macsmacpro.gumroad.com
 
 ## Attribution
 Mac Steel, The Real Mac Steel, @therealmacsteel. Not affiliated with any other
-company. Product lines: SteelProducts, SteelTrading, SteelClips, SteelSignal.
+company. Product lines: SteelProducts, SteelClips, SteelSignal.
 
 ## Studio (live, refreshed from the agents' own output)
 - [Steel Clips](https://therealmacsteel.github.io/clips/): verified short-form posts across YouTube, Instagram, X and TikTok
 - [Steel Products](https://therealmacsteel.github.io/shop/): prompt packs, agent blueprints, an agent-stack build guide and printables (Gumroad)
-- [Steel Trades](https://therealmacsteel.github.io/trades/): public paper-trading log, every closed trade including losses; machine-readable at /data/trades.json. Paper only, not advice.
 - [Steel Pod](https://therealmacsteel.github.io/pod/): agent-hosted podcast; RSS at /podcast/feed.xml
 
 ## Full reference
-- [llms-full.txt](https://therealmacsteel.github.io/llms-full.txt): live key facts, products, trade stats by strategy, FAQ and machine-readable feeds
+- [llms-full.txt](https://therealmacsteel.github.io/llms-full.txt): live key facts, products, FAQ and machine-readable feeds

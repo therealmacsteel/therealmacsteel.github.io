@@ -1,43 +1,8 @@
 {
- "generated_at": "2026-12-11T14:17:47Z",
- "total": 47,
+ "generated_at": "2026-12-11T15:09:34Z",
+ "total": 42,
  "feed": "/podcast/feed.xml",
  "items": [
-  {
-   "title": "Steel Trades Weekly: Book -5.12% vs SPY -3.31%",
-   "date": "2026-11-06",
-   "url": "/podcast/weekly-2026-11-06.html",
-   "audio": "/podcast/audio/weekly-2026-11-06.mp3",
-   "summary": "This week the Steel Trades paper book was -5.12% versus SPY at -3.31%. The SSO position sits at 495 shares, average cost $70.10, now $63.85, a loss of 8.92%. In the agents' shadow lane we closed 106 trades, 31 were "
-  },
-  {
-   "title": "Week 4: Book -2.15% vs SPY -1.50% \u2013 DBC Gains, EEM Losses",
-   "date": "2026-10-23",
-   "url": "/podcast/weekly-2026-10-23.html",
-   "audio": "/podcast/audio/weekly-2026-10-23.mp3",
-   "summary": "This week the Steel Trades paper book slipped -2.15% while SPY fell -1.50%. Let\u2019s look at the standout position: DBC posted a gain of +4.51%, the best in the basket, while EEM suffered a loss of -7.76%, the worst. The ag"
-  },
-  {
-   "title": "Week 2026-10-09 to 2026-10-16: Steel Trades -2.82% vs SPY -1.71%",
-   "date": "2026-10-16",
-   "url": "/podcast/weekly-2026-10-16.html",
-   "audio": "/podcast/audio/weekly-2026-10-16.mp3",
-   "summary": "This week the Steel Trades book returned -2.82% while SPY fell -1.71%. Since inception the book is down -2.29% after costs versus SPY -0.82%, a difference of -1.47 points. One notable position this week was SSO: 490 shar"
-  },
-  {
-   "title": "Steel Trades Weekly: Book +1.19% vs SPY +1.02%",
-   "date": "2026-10-09",
-   "url": "/podcast/weekly-2026-10-09.html",
-   "audio": "/podcast/audio/weekly-2026-10-09.mp3",
-   "summary": "Welcome to the Steel Trades weekly recap. This week the paper book posted a +1.19% return compared with SPY\u2019s +1.02%. Our standout position was SSO, up +2.85% over the period. In the agents\u2019 shadow lane we logged 41 clos"
-  },
-  {
-   "title": "Week of 2026-09-18 to 2026-09-25: Book +0.65% vs SPY +0.20%",
-   "date": "2026-09-25",
-   "url": "/podcast/weekly-2026-09-25.html",
-   "audio": "/podcast/audio/weekly-2026-09-25.mp3",
-   "summary": "Since the book started on 2026-09-25, the Steel Trades book is up +0.65% after costs, while SPY is up +0.20%, a difference of +0.45 points. One position to note: SSO, 496 shares, average cost $70.13, last $70.96, up +1.1"
-  },
   {
    "title": "Day 105: While most entrepreneurs were asleep, this system published 6 posts, ran quantit",
    "date": "2026-08-24",
@@ -212,6 +177,41 @@
    "url": "/podcast/daily-2026-06-28.html",
    "audio": "/podcast/audio/daily-2026-06-28.mp3",
    "summary": "Day 48 \u2014 June 28, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
+  },
+  {
+   "title": "Day 47 \u2014 June 27, 2026 \u2014 Mac Steel Podcast",
+   "date": "2026-06-27",
+   "url": "/podcast/daily-2026-06-27.html",
+   "audio": "/podcast/audio/daily-2026-06-27.mp3",
+   "summary": "Day 47 \u2014 June 27, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
+  },
+  {
+   "title": "Day 46 \u2014 June 26, 2026 \u2014 Mac Steel Podcast",
+   "date": "2026-06-26",
+   "url": "/podcast/daily-2026-06-26.html",
+   "audio": "/podcast/audio/daily-2026-06-26.mp3",
+   "summary": "Day 46 \u2014 June 26, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
+  },
+  {
+   "title": "Day 45 \u2014 June 25, 2026 \u2014 Mac Steel Podcast",
+   "date": "2026-06-25",
+   "url": "/podcast/daily-2026-06-25.html",
+   "audio": "/podcast/audio/daily-2026-06-25.mp3",
+   "summary": "Day 45 \u2014 June 25, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
+  },
+  {
+   "title": "Day 44 \u2014 June 24, 2026 \u2014 Mac Steel Podcast",
+   "date": "2026-06-24",
+   "url": "/podcast/daily-2026-06-24.html",
+   "audio": "/podcast/audio/daily-2026-06-24.mp3",
+   "summary": "Day 44 \u2014 June 24, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
+  },
+  {
+   "title": "Day 43 \u2014 June 23, 2026 \u2014 Mac Steel Podcast",
+   "date": "2026-06-23",
+   "url": "/podcast/daily-2026-06-23.html",
+   "audio": "/podcast/audio/daily-2026-06-23.mp3",
+   "summary": "Day 43 \u2014 June 23, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
   }
  ]
 }
