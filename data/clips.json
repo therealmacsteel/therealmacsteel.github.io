@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T17:17:29Z",
- "total_verified": 702,
+ "generated_at": "2026-12-11T18:17:31Z",
+ "total_verified": 703,
  "by_platform": {
+  "tiktok": 262,
   "instagram": 182,
-  "tiktok": 261,
   "youtube": 111,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7718102635592551710",
+   "ts": "2026-12-11T18:14:09.177570+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Designing a Fault-Tolerant System for Error Recovery \u2192 Implementing Agent-to-Agent Handoffs for Seamless Transitions \u2192 Cron S"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg0HclpxE0-/",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/DgiaSgZhUTz/",
    "ts": "2026-12-04T19:41:09.802570+00:00",
    "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7715505090693516575",
-   "ts": "2026-12-04T17:41:42.884765+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Summarize Video Quotes for Audio Ads \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video"
   }
  ]
 }
