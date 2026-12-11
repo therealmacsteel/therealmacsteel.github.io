@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T02:17:31Z",
- "total_verified": 700,
+ "generated_at": "2026-12-11T03:17:31Z",
+ "total_verified": 701,
  "by_platform": {
-  "tiktok": 260,
+  "tiktok": 261,
   "youtube": 111,
   "instagram": 181,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7717877010185506062",
+   "ts": "2026-12-11T03:05:24.282565+00:00",
+   "caption": "One long video, how many posts can you get? Turn it into clips and blogs with 25 repurposing prompts. Saves hours per video. Only numbers allowed: 10, 25."
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717830578107665694",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/DgiFhBJhCAn/",
    "ts": "2026-12-04T17:40:59.099023+00:00",
    "caption": "Do you override exits on 8 trades a week? When you let emotion replace a hard rule, you lose the edge a 3% take profit rule delivered in a paper\u2011trading week (July 6\u201110 2026) that "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7715278978877017374",
-   "ts": "2026-12-04T03:03:38.139663+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
   }
  ]
 }
