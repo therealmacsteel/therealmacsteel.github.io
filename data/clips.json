@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T15:17:31Z",
- "total_verified": 707,
+ "generated_at": "2026-12-12T16:17:30Z",
+ "total_verified": 708,
  "by_platform": {
+  "instagram": 184,
   "tiktok": 265,
-  "instagram": 183,
   "youtube": 111,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg2sE5KBxJg/",
+   "ts": "2026-12-12T16:15:34.650155+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7718247654152523022",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/Dgk-811uPLY/",
    "ts": "2026-12-05T19:02:46.089771+00:00",
    "caption": "Want your chatbot to sound real? Try Mac Steel's Conversation Design Pack with 25 prompts for better dialogue."
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7715876171568712990",
-   "ts": "2026-12-05T17:41:41.074021+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Output Formatting for Consistent and Informative Reporting \u2192 Personalizing Agent Identities for Enhanced Engagement \u2192 Agent S"
   }
  ]
 }
