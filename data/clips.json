@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T22:17:27Z",
- "total_verified": 710,
+ "generated_at": "2026-12-12T23:17:27Z",
+ "total_verified": 711,
  "by_platform": {
+  "tiktok": 267,
   "youtube": 112,
-  "tiktok": 266,
   "instagram": 184,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7718551060062752031",
+   "ts": "2026-12-12T22:41:40.312300+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Personalizing Agent Identities for Enhanced Engagement \u2192 Agent Self-Improvement through Feedback Loops \u2192 Caching Strategies f"
+  },
   {
    "platform": "youtube",
    "url": "https://www.youtube.com/shorts/JIICC7jthO8",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716021285075160351",
    "ts": "2026-12-06T03:04:15.180036+00:00",
    "caption": "Stop copying 200 prompts. Use 7. Your routine work can run unattended with Mac Steel\u2019s 7 Prompts from a live agent stack. Job 400 behaves like job 1. Get the cause of failures, not"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7715974748810792223",
-   "ts": "2026-12-06T00:03:43.750357+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
   }
  ]
 }
