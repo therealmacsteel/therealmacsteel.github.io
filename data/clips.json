@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T02:17:32Z",
- "total_verified": 711,
+ "generated_at": "2026-12-13T03:17:29Z",
+ "total_verified": 712,
  "by_platform": {
-  "tiktok": 267,
+  "tiktok": 268,
   "youtube": 112,
   "instagram": 184,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7718618719957617934",
+   "ts": "2026-12-13T03:03:38.620429+00:00",
+   "caption": "7 prompts keep a business system consistent and unattended Your routine work runs the same on job 400 as on job 1 No guessing, no drift, just reliable output Grab the free PDF from"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7718551060062752031",
@@ -220,12 +226,6 @@
    "url": "https://www.instagram.com/reel/DgnPTv-zMRW/",
    "ts": "2026-12-06T17:41:30.576810+00:00",
    "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7716021285075160351",
-   "ts": "2026-12-06T03:04:15.180036+00:00",
-   "caption": "Stop copying 200 prompts. Use 7. Your routine work can run unattended with Mac Steel\u2019s 7 Prompts from a live agent stack. Job 400 behaves like job 1. Get the cause of failures, not"
   }
  ]
 }
