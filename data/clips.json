@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T17:17:27Z",
- "total_verified": 713,
+ "generated_at": "2026-12-13T18:17:28Z",
+ "total_verified": 714,
  "by_platform": {
+  "tiktok": 269,
   "instagram": 185,
-  "tiktok": 268,
   "youtube": 112,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7718844820860570894",
+   "ts": "2026-12-13T17:41:39.623780+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Summarize Video Quotes for Audio Ads \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg5Q8ckoIlj/",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716324527990394142",
    "ts": "2026-12-06T22:41:32.784688+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Training Data Generation \u2192 Autonomous Agent Evaluation Metrics for Effective Performance Assessment \u2192 Error "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7716247231355014431",
-   "ts": "2026-12-06T17:41:41.626958+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
   }
  ]
 }
