@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T02:17:31Z",
- "total_verified": 717,
+ "generated_at": "2026-12-14T03:17:28Z",
+ "total_verified": 718,
  "by_platform": {
-  "tiktok": 271,
+  "tiktok": 272,
   "youtube": 113,
   "instagram": 185,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7718990329994562829",
+   "ts": "2026-12-14T03:05:34.466954+00:00",
+   "caption": "Hook it once, post five ways. Ready to skip the monthly fee? You get five blueprints pulled from a working AI business system. One Python script turns a topic into posts for five p"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7718944039436963085",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716618331838598431",
    "ts": "2026-12-07T17:41:38.803008+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast Transcripts \u2192 Summarize Video Quotes fo"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/reel/Dgp0Pdsxg5N/",
-   "ts": "2026-12-07T16:05:21.872921+00:00",
-   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
   }
  ]
 }
