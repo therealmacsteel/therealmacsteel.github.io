@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T19:17:29Z",
- "total_verified": 720,
+ "generated_at": "2026-12-14T20:17:28Z",
+ "total_verified": 721,
  "by_platform": {
+  "instagram": 187,
   "tiktok": 273,
-  "instagram": 186,
   "youtube": 113,
   "facebook": 39,
   "x": 91,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg8KFtIM5tl/",
+   "ts": "2026-12-14T20:15:42.161049+00:00",
+   "caption": "7 prompts, not a 200-prompt dump Your AI should handle routine work the same way every time, no guessing, no drift. Mac Steel\u2019s 7 Prompts give you identity briefs, scheduled task s"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7719215904113839391",
@@ -220,12 +226,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7716716874997763358",
    "ts": "2026-12-08T00:03:26.315598+00:00",
    "caption": "25 prompts for your chatbot dialogue Your business gets better conversations with Mac Steel's Chatbot Conversation Design Pack. 25 prompts built for engaging chatbot dialogue. Stop"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7716695602804903181",
-   "ts": "2026-12-07T22:41:35.559334+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
   }
  ]
 }
