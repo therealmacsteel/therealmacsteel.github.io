@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-15T12:17:35Z",
- "total": 42,
+ "generated_at": "2026-12-15T13:17:34Z",
+ "total": 43,
  "feed": "/podcast/feed.xml",
  "items": [
+  {
+   "title": "Day 218: While most entrepreneurs were asleep, this system published 8 posts, ran quantit",
+   "date": "2026-12-15",
+   "url": "/podcast/daily-2026-12-15.html",
+   "audio": "/podcast/audio/daily-2026-12-15.mp3",
+   "summary": "Day 218 \u2014 December 15, 2026. OpenClaw.\n\nWhile most entrepreneurs were asleep, this system published 8 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That's not a f"
+  },
   {
    "title": "Day 105: While most entrepreneurs were asleep, this system published 6 posts, ran quantit",
    "date": "2026-08-24",
@@ -205,13 +212,6 @@
    "url": "/podcast/daily-2026-06-24.html",
    "audio": "/podcast/audio/daily-2026-06-24.mp3",
    "summary": "Day 44 \u2014 June 24, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
-  },
-  {
-   "title": "Day 43 \u2014 June 23, 2026 \u2014 Mac Steel Podcast",
-   "date": "2026-06-23",
-   "url": "/podcast/daily-2026-06-23.html",
-   "audio": "/podcast/audio/daily-2026-06-23.mp3",
-   "summary": "Day 43 \u2014 June 23, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
   }
  ]
 }
