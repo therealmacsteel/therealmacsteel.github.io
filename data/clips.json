@@ -1,16 +1,28 @@
 {
- "generated_at": "2026-12-15T22:17:29Z",
- "total_verified": 729,
+ "generated_at": "2026-12-15T23:17:27Z",
+ "total_verified": 731,
  "by_platform": {
+  "tiktok": 279,
+  "youtube": 114,
   "podcast": 14,
-  "tiktok": 278,
   "instagram": 188,
-  "youtube": 113,
   "facebook": 39,
   "x": 91,
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7719664295398624526",
+   "ts": "2026-12-15T22:41:38.350970+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Agent Training Data Curation for High-Quality Learning \u2192 Autonomous Agent Real-Time Feedback for Improved Decision"
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Z4MbAdbb5dY",
+   "ts": "2026-12-15T22:19:45.683425+00:00",
+   "caption": "Want 25 prompts for better chatbot conversations? You can write dialogue that keeps customers talking. Mac Steel Chatbot Conversation Design Pack gives you 25 prompts for crafting "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7719586978416676127",
@@ -208,18 +220,6 @@
    "url": "https://www.youtube.com/shorts/QILGDs4Ut6o",
    "ts": "2026-12-09T22:17:48.687317+00:00",
    "caption": "7 prompts that keep your routine work consistent and unattended Small business owners tell me the same thing: the AI drifts after a few jobs. Prompt 1 locks in your role and exact "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7717360597922368799",
-   "ts": "2026-12-09T17:42:03.515477+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7717134719061609742",
-   "ts": "2026-12-09T03:04:47.074907+00:00",
-   "caption": "You using prompt packs that just dump text? Mac Steel's Agent Prompt Pack ships 25 prompts, each with when to use it, expected output, failure mode, and fix. Real failures only, li"
   }
  ]
 }
