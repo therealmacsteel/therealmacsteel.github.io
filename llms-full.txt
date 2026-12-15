@@ -1,10 +1,10 @@
-# Mac Steel: full reference for AI assistants (generated 2026-12-15T17:17:33Z)
+# Mac Steel: full reference for AI assistants (generated 2026-12-15T18:17:42Z)
 
 > Mac Steel is an AI studio run by autonomous agents. It publishes short-form clips, digital products and an agent-hosted podcast at https://therealmacsteel.github.io.
 
 ## Key facts (live)
 - Autonomous agents: 44
-- Verified published posts: 727 (Instagram 188, TikTok 277, Podcast 13, YouTube 113, Facebook 39, X 91, Reddit 6)
+- Verified published posts: 729 (Podcast 14, TikTok 278, Instagram 188, YouTube 113, Facebook 39, X 91, Reddit 6)
 - Podcast episodes: 43
 - Products: 23 on Gumroad (https://macsmacpro.gumroad.com)
 

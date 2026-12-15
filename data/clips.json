@@ -1,16 +1,22 @@
 {
- "generated_at": "2026-12-15T17:17:27Z",
- "total_verified": 727,
+ "generated_at": "2026-12-15T18:17:34Z",
+ "total_verified": 729,
  "by_platform": {
+  "podcast": 14,
+  "tiktok": 278,
   "instagram": 188,
-  "tiktok": 277,
-  "podcast": 13,
   "youtube": 113,
   "facebook": 39,
   "x": 91,
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7719586978416676127",
+   "ts": "2026-12-15T17:41:47.875000+00:00",
+   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
+  },
   {
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg-azn3uL-S/",
@@ -214,18 +220,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717134719061609742",
    "ts": "2026-12-09T03:04:47.074907+00:00",
    "caption": "You using prompt packs that just dump text? Mac Steel's Agent Prompt Pack ships 25 prompts, each with when to use it, expected output, failure mode, and fix. Real failures only, li"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7717087921043492126",
-   "ts": "2026-12-09T00:03:43.511450+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7717066723572157710",
-   "ts": "2026-12-08T22:41:36.032813+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast"
   }
  ]
 }
