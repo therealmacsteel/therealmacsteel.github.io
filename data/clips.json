@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T19:17:28Z",
- "total_verified": 736,
+ "generated_at": "2026-12-16T20:17:33Z",
+ "total_verified": 737,
  "by_platform": {
+  "instagram": 190,
   "tiktok": 282,
-  "instagram": 189,
   "podcast": 15,
   "youtube": 114,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhBTp1zvyXV/",
+   "ts": "2026-12-16T19:40:19.804884+00:00",
+   "caption": "Want a scheduled AI system for your business without a monthly SaaS bill? You get 5 real workflows pulled straight from Mac Steel. Blueprint 01 turns one topic into posts for five "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7719958117374512415",
@@ -214,12 +220,6 @@
    "url": "https://www.instagram.com/reel/Dg0HclpxE0-/",
    "ts": "2026-12-11T16:14:08.474512+00:00",
    "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7717877010185506062",
-   "ts": "2026-12-11T03:05:24.282565+00:00",
-   "caption": "One long video, how many posts can you get? Turn it into clips and blogs with 25 repurposing prompts. Saves hours per video. Only numbers allowed: 10, 25."
   }
  ]
 }
