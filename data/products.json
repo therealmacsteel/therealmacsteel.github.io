@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:17:40Z",
+ "generated_at": "2026-12-16T02:17:37Z",
  "store": "https://macsmacpro.gumroad.com",
  "items": [
   {
@@ -11,9 +11,9 @@
   },
   {
    "slug": "agent-stack",
-   "name": "Build Your Own Agent Stack",
+   "name": "Run a self-hosted AI agent stack on one Mac using free tiers first",
    "url": "https://macsmacpro.gumroad.com/l/dkhfzd",
-   "description": "The complete build for a self-hosted AI agent system that runs your business 24/7 \u2014 on hardware you already own, routed to local models and free API tiers first.",
+   "description": "Mac Steel built a self-hosted AI agent system that runs on a single Mac using local models and free API tiers first \u2014 no cloud lock-in.",
    "image": null
   },
   {
