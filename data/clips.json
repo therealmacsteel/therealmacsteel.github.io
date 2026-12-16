@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T02:17:31Z",
- "total_verified": 732,
+ "generated_at": "2026-12-16T03:17:31Z",
+ "total_verified": 733,
  "by_platform": {
-  "tiktok": 280,
+  "tiktok": 281,
   "youtube": 114,
   "podcast": 14,
   "instagram": 188,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7719732399310916877",
+   "ts": "2026-12-16T03:05:07.260966+00:00",
+   "caption": "Can your current hardware run AI 24/7? Stop renting AI and run your own stack on hardware you already own. The full 14 page build guide has six sections, from daily jobs to the exa"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7719685659341966623",
@@ -214,12 +220,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7717731620094020894",
    "ts": "2026-12-10T17:41:47.718051+00:00",
    "caption": "5 prompts you can paste into any AI assistant today: \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7717505307320028430",
-   "ts": "2026-12-10T03:02:56.056046+00:00",
-   "caption": "how long does your content system take? 5 blueprints, 3 to 8 minutes per topic, one PDF with setup steps and commands"
   }
  ]
 }
