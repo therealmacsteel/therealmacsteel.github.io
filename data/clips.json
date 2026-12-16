@@ -1,16 +1,22 @@
 {
- "generated_at": "2026-12-16T12:17:27Z",
- "total_verified": 733,
+ "generated_at": "2026-12-16T13:17:30Z",
+ "total_verified": 734,
  "by_platform": {
+  "podcast": 15,
   "tiktok": 281,
   "youtube": 114,
-  "podcast": 14,
   "instagram": 188,
   "facebook": 39,
   "x": 91,
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "podcast",
+   "url": "https://therealmacsteel.github.io/podcast/daily-2026-12-16.html",
+   "ts": "2026-12-16T13:17:00.222563+00:00",
+   "caption": "Day 219: While most entrepreneurs were asleep, this system published 11 posts, ran quanti"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7719732399310916877",
@@ -214,12 +220,6 @@
    "url": "https://www.youtube.com/shorts/4CLcWu_IXtE",
    "ts": "2026-12-10T22:18:57.604143+00:00",
    "caption": "Tired of prompt packs that drop text and say good luck? You get 25 prompts, each with when to use it, expected output, failure mode, and fix. No guessing. Real failure modes includ"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7717731620094020894",
-   "ts": "2026-12-10T17:41:47.718051+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video"
   }
  ]
 }
