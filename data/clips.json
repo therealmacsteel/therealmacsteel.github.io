@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T23:17:30Z",
- "total_verified": 738,
+ "generated_at": "2026-12-17T00:17:27Z",
+ "total_verified": 739,
  "by_platform": {
-  "tiktok": 283,
+  "tiktok": 284,
   "instagram": 190,
   "podcast": 15,
   "youtube": 114,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7720056611317763358",
+   "ts": "2026-12-17T00:03:25.452663+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7720035611737902350",
@@ -214,12 +220,6 @@
    "url": "https://www.instagram.com/reel/Dg0b_VvBqK8/",
    "ts": "2026-12-11T20:14:09.131801+00:00",
    "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718102635592551710",
-   "ts": "2026-12-11T18:14:09.177570+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Designing a Fault-Tolerant System for Error Recovery \u2192 Implementing Agent-to-Agent Handoffs for Seamless Transitions \u2192 Cron S"
   }
  ]
 }
