@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-17T13:17:31Z",
- "total": 44,
+ "generated_at": "2026-12-18T02:17:38Z",
+ "total": 45,
  "feed": "/podcast/feed.xml",
  "items": [
+  {
+   "title": "Day 220: Mac Steel Daily AI Business Update",
+   "date": "2026-12-17",
+   "url": "/podcast/daily-2026-12-17.html",
+   "audio": "/podcast/audio/daily-2026-12-17.mp3",
+   "summary": "Mac Steel Daily AI Business Update\n\nDay 220 | December 17, 2026\n\n[0:00\u20130:30] HOOK\n\nDay 220. Six posts today. Zero leads.\n\nAnd here's the interesting part: the trading system generated a BUY signal, but the recorded "
+  },
   {
    "title": "Day 219: While most entrepreneurs were asleep, this system published 11 posts, ran quanti",
    "date": "2026-12-16",
@@ -205,13 +212,6 @@
    "url": "/podcast/daily-2026-06-26.html",
    "audio": "/podcast/audio/daily-2026-06-26.mp3",
    "summary": "Day 46 \u2014 June 26, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
-  },
-  {
-   "title": "Day 45 \u2014 June 25, 2026 \u2014 Mac Steel Podcast",
-   "date": "2026-06-25",
-   "url": "/podcast/daily-2026-06-25.html",
-   "audio": "/podcast/audio/daily-2026-06-25.mp3",
-   "summary": "Day 45 \u2014 June 25, 2026. Mac Steel. While most entrepreneurs were asleep, this system published 0 posts, ran quantitative market analysis, and built a lead pipeline \u2014 without a single human touch. That"
   }
  ]
 }

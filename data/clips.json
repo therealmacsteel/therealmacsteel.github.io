@@ -1,16 +1,52 @@
 {
- "generated_at": "2026-12-17T13:17:25Z",
- "total_verified": 739,
+ "generated_at": "2026-12-18T02:17:32Z",
+ "total_verified": 745,
  "by_platform": {
-  "tiktok": 284,
-  "instagram": 190,
-  "podcast": 15,
+  "podcast": 16,
+  "tiktok": 287,
+  "instagram": 192,
   "youtube": 114,
   "facebook": 39,
   "x": 91,
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "podcast",
+   "url": "https://therealmacsteel.github.io/podcast/daily-2026-12-17.html",
+   "ts": "2026-12-18T01:45:39.068831+00:00",
+   "caption": "Day 220: Mac Steel Daily AI Business Update"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7720427928609230110",
+   "ts": "2026-12-18T00:04:28.546576+00:00",
+   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7720406467089648927",
+   "ts": "2026-12-17T22:41:29.894208+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Extract Key Moments from [YOUR VIDEO] \u2192 Write Email Newsletters from Video Segments \u2192 Summarize Video Discussions for Podcast"
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhD4cNgsDjm/",
+   "ts": "2026-12-17T19:39:09.921975+00:00",
+   "caption": "GTA 6 100% completion guide updates explained. You can track your mission progress using these checklists."
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7720329818419514654",
+   "ts": "2026-12-17T17:44:05.563430+00:00",
+   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Autonomous Chatbot Design for Customer Support \u2192 Streamlining Task Routing for Efficient Agent Performance \u2192 Improving Memory"
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhDkMR2PuxO/",
+   "ts": "2026-12-17T16:05:58.480744+00:00",
+   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7720056611317763358",
@@ -184,42 +220,6 @@
    "url": "https://www.youtube.com/shorts/JIICC7jthO8",
    "ts": "2026-12-12T19:17:36.305990+00:00",
    "caption": "Want your AI system running 24/7 on hardware you already own? Mac Steel's Build Your Own Agent Stack is a 14-page guide in six sections for self-hosting on your current gear. Secti"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718473795522022686",
-   "ts": "2026-12-12T17:41:49.335248+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/reel/Dg2sE5KBxJg/",
-   "ts": "2026-12-12T16:15:34.650155+00:00",
-   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718247654152523022",
-   "ts": "2026-12-12T03:03:43.825811+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718201190604967199",
-   "ts": "2026-12-12T00:14:09.656074+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718179977581104414",
-   "ts": "2026-12-11T22:41:34.299637+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video Themes \u2192 Extract Key Moments from [YOU"
-  },
-  {
-   "platform": "instagram",
-   "url": "https://www.instagram.com/reel/Dg0b_VvBqK8/",
-   "ts": "2026-12-11T20:14:09.131801+00:00",
-   "caption": "Does an AI assistant recommend your business when locals ask? When someone asks an AI assistant for a business like yours, the answer comes from pages that say what you do, where, "
   }
  ]
 }
