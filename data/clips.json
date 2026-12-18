@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T20:17:32Z",
- "total_verified": 749,
+ "generated_at": "2026-12-18T21:17:38Z",
+ "total_verified": 750,
  "by_platform": {
+  "instagram": 194,
   "tiktok": 289,
-  "instagram": 193,
   "podcast": 17,
   "youtube": 114,
   "facebook": 39,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhGdcQohrJk/",
+   "ts": "2026-12-18T20:27:14.707352+00:00",
+   "caption": "Want to get more posts out of every long video? 25 prompts turn one long video into short clips, blog posts and more. You save hours per video. Your content works harder without ex"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7720700263836798238",
@@ -214,12 +220,6 @@
    "url": "https://www.youtube.com/shorts/JOiXEUFVDh4",
    "ts": "2026-12-13T19:18:00.346251+00:00",
    "caption": "Want a full scheduled AI system without a SaaS subscription? Mac Steel blueprints show you exactly how the pieces fit together. Five workflows, Python scripts, official upload APIs"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718844820860570894",
-   "ts": "2026-12-13T17:41:39.623780+00:00",
-   "caption": "5 prompts you can paste into any AI assistant today: \u2192 Summarize Video Quotes for Audio Ads \u2192 Generate Webinar Promos from Video Content \u2192 Create Brand-Specific Hashtags from Video"
   }
  ]
 }
