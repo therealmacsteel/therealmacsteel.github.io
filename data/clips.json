@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T02:17:32Z",
- "total_verified": 751,
+ "generated_at": "2026-12-19T03:17:30Z",
+ "total_verified": 752,
  "by_platform": {
-  "tiktok": 290,
+  "tiktok": 291,
   "instagram": 194,
   "podcast": 17,
   "youtube": 114,
@@ -11,6 +11,12 @@
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@therealmacsteel/video/7720845444217130270",
+   "ts": "2026-12-19T03:04:23.806148+00:00",
+   "caption": "25 prompts, each with when to use it, expected output, failure mode, and a fix Stop pasting text blocks and hoping your AI assistant figures it out. Your prompts need context, not "
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7720799135623925023",
@@ -214,12 +220,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7718944039436963085",
    "ts": "2026-12-14T00:06:07.848309+00:00",
    "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718922144847072543",
-   "ts": "2026-12-13T22:41:40.017135+00:00",
-   "caption": "7 prompts you can paste into any AI assistant today: \u2192 Agent Identity Brief \u2192 Scheduled Task Specification \u2192 Build-in-Public Content \u2192 Lead Scoring for a Small Model \u2192 Self-Heal Di"
   }
  ]
 }
