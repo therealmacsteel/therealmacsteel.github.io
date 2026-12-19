@@ -1,16 +1,22 @@
 {
- "generated_at": "2026-12-19T12:17:30Z",
- "total_verified": 752,
+ "generated_at": "2026-12-19T13:17:27Z",
+ "total_verified": 753,
  "by_platform": {
+  "podcast": 18,
   "tiktok": 291,
   "instagram": 194,
-  "podcast": 17,
   "youtube": 114,
   "facebook": 39,
   "x": 91,
   "reddit": 6
  },
  "items": [
+  {
+   "platform": "podcast",
+   "url": "https://therealmacsteel.github.io/podcast/daily-2026-12-19.html",
+   "ts": "2026-12-19T13:16:07.777022+00:00",
+   "caption": "Day 222: While most entrepreneurs were asleep, this system published 6 posts, ran quantit"
+  },
   {
    "platform": "tiktok",
    "url": "https://www.tiktok.com/@therealmacsteel/video/7720845444217130270",
@@ -214,12 +220,6 @@
    "url": "https://www.tiktok.com/@therealmacsteel/video/7718990329994562829",
    "ts": "2026-12-14T03:05:34.466954+00:00",
    "caption": "Hook it once, post five ways. Ready to skip the monthly fee? You get five blueprints pulled from a working AI business system. One Python script turns a topic into posts for five p"
-  },
-  {
-   "platform": "tiktok",
-   "url": "https://www.tiktok.com/@therealmacsteel/video/7718944039436963085",
-   "ts": "2026-12-14T00:06:07.848309+00:00",
-   "caption": "Does an AI assistant name your business? An AI assistant recommends the businesses whose pages say plainly what they do, where, and for whom. $97 audit: scored report + ranked fixe"
   }
  ]
 }
